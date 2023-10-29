@@ -1,6 +1,6 @@
+## Important Notice
 Week 2 is no more hand-holding. The main things to do will be listed, but you must fill in and optimize as you go. For example, if you need Enchant Stones, you should get as far as you can in Enchant Stone Dungeon before sweeping.
 
-**Important note:**
 Please keep the following in mind going forward. This guide will no longer inform you or remind you to do any of them.
 - This guide is written from an offline farming point-of-view. As you may know, online farming is way more efficient than offline farming. You may use this guide for online farming; however, you are advised to refrain from pushing stages unless you can maintain a 15s or less clear time.
 - Complete your daily missions.
@@ -16,8 +16,8 @@ Please keep the following in mind going forward. This guide will no longer infor
 - Level up your Titles using Fame for benefits. Do not level Titles that do not give bonuses; the diamond rewards are not worth it.
 - Feed weapons to increase Ego EXP. Do not use your armors.
 
-Notes:
-- This week, whenever you are able to, get `General Emblem`.
+## Notes for this week:
+- Whenever you are able to, get `General Emblem`.
 - Do not use your Raid tickets until 25-50.
 - For Growth stats, you may follow these if you have no clear plan or preference.
     - ATK: Prioritize to Lv10,000.
