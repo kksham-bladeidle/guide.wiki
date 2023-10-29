@@ -1,5 +1,5 @@
 ## Important Notice
-Week 2 is no more hand-holding. The main things to do will be listed, but you must fill in and optimize as you go. For example, if you need Enchant Stones, you should get as far as you can in Enchant Stone Dungeon before sweeping.
+Week 2 onward is no more hand-holding. The main things to do will be listed, but you must fill in and optimize as you go. For example, if you need Enchant Stones, you should get as far as you can in Enchant Stone Dungeon before sweeping. Additionally, you must figure out allocating resources to ACU and/or PEN to meet the requirements on your own. PEN is the more important requirement of the two. Lacking a single PEN stat will reduce your DMG by half. Lacking ACU may result in missing some attacks, but as long as your ACU is not too far behind, you won't miss too many hits.
 
 Please keep the following in mind going forward. This guide will no longer inform you or remind you to do any of them.
 - This guide is written from an offline farming point-of-view. As you may know, online farming is way more efficient than offline farming. You may use this guide for online farming; however, you are advised to refrain from pushing stages unless you can maintain a 15s or less clear time.
