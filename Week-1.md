@@ -1,0 +1,713 @@
+Highly recommended to have at least 90 minutes of time, ideally 120 minutes, that you can dedicate to the game each day upon starting the game. For the first week, average expected play time is 120 minutes per day to get through all the tasks. If you do not have enough time, you can pick up where you left off later; however, doing so may derail your pacing with the guide. Please make your own adjustments. The first week of the game is a very busy time and will be the only week broken up into individual days in this guide.
+
+## Day 1  (75 - 90 minutes)
+- Click the `Buff` button. Alternatively, purchase the Ad Free package in Shop.
+    - Watch an ad to get an EXP buff for 1 hour.
+    - Watch an ad to get a Gold buff for 1 hour.
+    - Move speed and attack speed are optional. These stats are not very impactful in this game.
+- Menu > Coupons
+    - `GRANDOPEN`
+    - `GLOBALOPEN`
+    - Note: there are a few more coupons, but you won't have the necessary level to claim them today. Don't worry, they will be mentioned later.
+- Collect daily rewards from:
+    - Menu
+    - Special Attendance
+    - Event Shop
+- Growth > Growth
+    - Follow the in-game guide for upgrading your Growth stats.
+- Growth > Level Up
+    - Level up is a manual process. You must click the Level Up button to increase your level.
+    - Put all your Stat Points into ATK.
+- Growth > Skills
+    - The skills you pick isn't important right now. Just equip what you have available. Any combination will be okay.
+    - Level up your skills when possible.
+- Stage Progression
+    - Near the bottom right corner, you should see a button above the Auto button. Upon starting the game, it should say Breakthrough. Keep an eye on this from time-to-time to make sure it says Breakthrough.
+    - If it says Repeat, click on it, set the Chapter to be `5` and Stage to `25` so it goes back to Breakthrough mode until you get to 5-25.
+- Summons
+    - Get a Mythical-tier sword: Black Whale Shade
+        - You are guaranteed to get one on summon Lv 6, but you can get one before then.
+        - If there is a shiny, sparkly, green chest icon to the left or your summon level, click on it to receive your level reward.
+        - Inventory > Equipment > Weapon: click the Merge All button on the top left to unlock higher tier weapons quicker.
+    - Get Legendary-tier armors
+        - You should be able to get a Legendary-tier armor and helmet by Lv4 summon.
+        - It is fine to not have a Legendary-tier glove for now.
+    - Make sure you equip the new gear!
+    - Do not Upgrade the equipment.
+- Shop > Costume tab
+    - After you have your Mythical-tier sword and Legendary-tier armors, spend all your diamonds on buying costumes. Buy all the Outfit Costume and Weapon Costume, starting with Outfit Costume.
+    - You should be able to buy all the Outfit Costume and some Weapon Costume within your first hour of play.
+- Growth > Upgrade
+    - As you unlock Upgrades (aka Skins), challenge the dungeon to get it.
+    - You should get up to `Hero of Advancement` by today.
+    - As you get each skin, you want to unlock the Owned Effect. Go to Inventory > Equipment > Skin I:
+        - Click on the new skin and click on `Change Option`, then `Auto Change` in the bottom left. Check the `Auto Change of all Option Slots` and click the orange `Auto Change` button.
+        - If you get back RNG and lack the dice to complete this process, come back to it later.
+- Shop > Ad to get daily stuff
+    - If you don't have the Ads Package, you will need to watch ads. For the first week, this guide will assume that you get everything in this shop daily, so the results are consistent.
+- Try to complete your `Day 1` tasks in `Guide Quest`. You should be able to do everything except `Reach Lv. 200` and `It's the Day 2!` tasks in a little over your first hour of play if you followed the guide up to this point.
+- You should be able to beat up to Chapter 5, Stage 24 (aka 5-24) by the time you complete the above-mentioned `Guide Quest` tasks. If you can beat 5-25, even better. If not, that's ok. At this point, you can close the game. See you tomorrow!
+
+## Day 2  (100 - 120 minutes)
+- Collect your daily rewards.
+- Inventory > Supplies
+    - Open all your chests.
+- Level up your character
+    - Your character should be Lv500+.
+    - Put all your Stat Points into ATK.
+- Menu > Coupons
+    - `THANKYOU`
+    - `BLADE0422`
+- Growth > Growth
+    - Follow the in-game guide for upgrading your Growth stats.
+    - Have your DEF level be roughly half of your HP level.
+- Shop > Costume tab
+    - Buy all remaining costumes.
+- Mission > Daily
+    - Do 10 summons of Weapon. (Use Summon Tickets if you have them.)
+    - Do 10 summons of Armor. (Use Summon Tickets if you have them.)
+    - Inventory > Weapon / Armor > Merge All
+    - Doing the above steps should complete your daily missions.
+- Summon Relic
+    - Use all your diamonds and summon Relic until you max out your relics. Max level for each Relic is 60.
+    - It is possible to max all of the Relics in this sitting, but you may not get it all done at the moment. It is fine if you are not able to max them all. Continue on. When you get more diamonds, continue summoning Relics until you are done.
+- Growth > Upgrade
+    - Click on the small gear icon at the top right corner of the upgrade to equip skills.
+    - Set your skills to Crescent Moon Slash, Reckless Blast, and Summon Tornado.
+    - Then challenge `Hero of Razor Sharp Blade`.
+    - Get the Owned Effect of `Hero of Razor Sharp Blade`.
+        - Do the same for any other skins you did not finish yesterday.
+- Growth > Skills
+    - Set your skills to: Chain Dash, Charge Boom, and Summon Tornado.
+- Click the `Buff` button. Alternatively, purchase the Ad Free package in Shop.
+    - Watch an ad to get an EXP buff for 1 hour.
+    - Watch an ad to get a Gold buff for 1 hour.
+- Stage Breakthrough
+    - Click on the Repeat button near the bottom right corner.
+    - Set Chapter to `7` and Stage to `50`.
+- Dungeon > Emblem Dungeon
+    - When you unlock it, Equip Skills: Reckless Blast, Gravity Hole, Summon Tornado.
+    - Clear the first 2 Floors of Emblem Dungeon.
+    - Use 2 Emblem tickets, then go to Growth > Emblem and get `Apprentice Emblem`.
+- Summon M1 Weapon
+    - Use all of your summon tickets.
+    - If you're done with Relics, you can use some diamonds as well.
+- Dungeon > Enchant Stone Dungeon
+    - Equip Skills: Reckless Blast, Gravity Hole, Summon Tornado
+    - Clear as far as you can, at least up to Chapter 10.
+- Dungeon > Treasure Dungeon
+    - Clear as far as you can.
+- Summon Armors
+    - After getting M1 sword, summon armors. Aim for L1, at a minimum. M4 would be great!
+    - You can upgrade the armor or helmet as needed to survive. Try to keep your usage of Enchant Stones to a minimum.
+- Dungeon > Pet Dungeon
+    - Equip skills: Reckless Blast, Gravity Hole, Summon Tornado
+    - Clear up to 5-5.
+    - Set your Pets to: Pig, Giant Pig, Bee, Poison Mushroom, Giant Bee
+- At this point, you should have completed all of Day 1's Guide Quest. You should only have `Lv 600` and `Day 3` tasks remaining for Day 2. If you didn't get to doing some things before, you can get them done now.
+- With any remaining diamonds, summon for a G4 sword, then level it up to 50. If you didn't pull it, you should be able to merge one.
+- Set the Stage Breakthrough to Chapter `8` and Stage `25` to unlock Guild and Insignia Dungeon.
+- Upon unlocking Guild, you can join one or create one for yourself at a cost of 30,000 diamonds. Either option is okay.
+- Shop > Ad to get daily stuff
+- Growth > Level Up
+    - Spend 300 diamonds to reset your ATK stat.
+    - Level `Increase Stage Drop Rate` to 500.
+    - Use the rest on `Increase Skill Book Drop Rate`.
+- At this point, you can close the game. See you tomorrow!
+
+## Day 3  (100 - 120 minutes)
+- Collect your daily rewards.
+- Inventory > Supplies
+    - Open all your chests except Legendary or God EXP/Gold chests. They're the purple- and red- colored ones.
+- Level up your character
+    - Your character should be close to Lv1000.
+    - Spend 600 diamonds to reset your Level skills.
+    - Put all your Stat Points into ATK.
+- Summons
+    - Use all of your Weapon and Armor summon tickets.
+    - If you want to speed up, use `Skip Effect` and `Combo Summon`. Upon getting Summon Level 10, use `300+120` multi-summon.
+    - After using up all your tickets, spend all your diamonds on Weapon summons.
+    - You should have just enough to get to Lv12 Weapon summon. If not, you should be very close. Perhaps collect some rewards, open chests, etc..
+    - Collect your summon chests. It is the shiny, sparkly, green chest icon to the left or your summon level.
+    - At the end of this, you should have a G1 sword. You should not merge your weapons to get this.
+- Inventory > Equipment
+    - Do a single merge for Weapon and Armor to complete daily mission.
+    - Do not use the `Merge All` button.
+- Inventory > Equipment > Weapon
+    - Equip your G1 sword.
+    - Level up your G1 sword as much as you can.
+- Growth > Upgrade
+    - Equip skills: Phantom Blade, Reckless Blast, Summon Tornado
+    - Get `Hero of Paladin`.
+- Inventory > Equipment > Skin I
+    - Select `Hero of Paladin`.
+    - Click `Change Option`, then `Auto Change` in the bottom left. Check the `Auto Change of all Option Slots` and click the orange `Auto Change` button.
+- Stage Breakthrough
+    - Click on the Repeat button near the bottom right corner.
+    - Set Chapter to `8` and Stage to `50`.
+- Growth > Skills
+    - Equip: Blasting Wheel, Reckless Blast, Gravity Hole, Summon Tornado
+- Click the `Buff` button. Alternatively, purchase the Ad Free package in Shop.
+    - Watch an ad to get an EXP buff for 1 hour.
+    - Watch an ad to get a Gold buff for 1 hour.
+- Do not go past this step! Everything after assumes you have cleared 8-50.
+    - Go to Shop and collect your free `Special Free Gold & EXP Package`.
+    - Keep it and do not use it.
+- Community > Guild > Guild Shop
+    - Buy 3 EXP Chests
+    - Buy 1 Gold Chest
+- Inventory > Supplies
+    - Click on `Open All Chests` in the top left corner.
+    - Check `Select All`, then `Open`.
+- Growth > Growth
+    - Level up your ATK to Lv1100 to unlock `CRIT RATE`.
+    - Spend all your gold maxing `CRIT RATE`.
+- Growth > Level Up
+    - Click `Level Up` button.
+    - Level `Skill ATK` to 500.
+    - Put the rest of your Stat Points into ATK.
+- Growth > Skills
+    - Equip: Blasting Wheel, Reckless Blast, Rain of Sword, Summon Tornado
+- Arena > Doppelganger
+    - Equip skills: Reckless Blast, Space Field, Phantom Blade, Summon Tornado
+    - It's an RNG showdown. Play it twice. You may win; you may not.
+- Arena > PvP
+    - Equip skills: Summon Tornado, Phantom Blade, Rain of Sword, Piercing Blade
+    - Use all of your PvP tickets. Get to `Bronze 1`.
+- Dungeons
+    - Pet Dungeon
+        - Equip skills: Rain of Sword, Piercing Blade, Gravity Hole, Summon Tornado
+        - Clear up to `7-10`.
+        - Equip `Wolf` over `Poison Mushroom` when you unlock it.
+    - Treasure Dungeon
+        - Equip skills: Charge Boom, Rain of Sword, Piercing Blade, Summon Tornado
+        - Clear as far as you can.
+    - Emblem Dungeon
+        - Equip skills: Rain of Sword, Piercing Blade, Gravity Hole, Summon Tornado
+        - Clear as far as you can. You should clear up to Floor 14.
+        - After that, using 4 Emblem Sweep tickets should get you the next Emblem - `Soldier Emblem`.
+        - Go to Growth > Emblem to get it.
+    - Insignia Dungeon
+        - Equip skills: Rain of Sword, Piercing Blade, Gravity Hole, Summon Tornado
+        - Clear as far as you can.
+        - After that, go to Growth > Insignia and level it up. You should get to Lv 3 on Ancient Insignia.
+    - Enchant Stone Dungeon
+        - Equip skills: Phantom Blade, Rain of Sword, Piercing Blade, Summon Tornado
+        - Clear as far as you can. You should clear up to Chapter 23.
+        - Go to Inventory > Equipment > Weapon, and level up your G1 sword to 100.
+- Summon Armor
+    - Get to Armor Summon Lv 8, then stop. Use your summon tickets first.
+    - After that, go to Inventory > Equipment. You should have M2 for Gloves, Armor, and Helmet. If you have M1, even better. Equip your highest tier armor pieces.
+- Stage Breakthrough
+    - Click on the Repeat button near the bottom right corner.
+    - Set Chapter to `9` and Stage to `50`.
+- At this point, you should have completed all of Day 3's Guide Quest. You should only have `Day 4` tasks remaining.
+- Shop > Package > Costume Package
+    - Using Free Coins, buy the `Red Riding Hood Costume Package`.
+- Growth > Upgrade
+    - Clear `Hero of Holiness`.
+- Inventory > Equipment > Skin I
+    - Select `Hero of Holiness`.
+    - Click `Change Option`, then `Auto Change` in the bottom left. Check the `Auto Change of all Option Slots` and click the orange `Auto Change` button.
+- Stage Breakthrough
+    - Click on the Repeat button near the bottom right corner.
+    - Set Chapter to `10` and Stage to `50`.
+    - It is unlikely that you will clear up to 10-50, but you should clear 10-25 to unlock Breakthrough Dungeon. After that, let it run and get as far as you can.
+- Dungeon > Breakthrough Dungeon
+    - Equip skills: Phantom Blade, Rain of Sword, Piercing Blade, Summon Tornado
+    - Play it to clear Lv1. If you can clear Lv2, even better.
+- Growth > Growth
+    - Level up `CRIT RATE`.
+- Growth > Level Up
+    - Level up and spend 300 diamonds to reset your ATK points.
+    - Level `Increase Stage Drop Rate` to 500.
+    - Level `Increase Skill Book Drop Rate` to 500.
+    - For reference, you should be Lv2000 or very close to it.
+- Shop > Ad to get daily stuff
+- At this point, you can close the game. See you tomorrow!
+
+## Day 4  (75 minutes)
+- Collect your daily rewards.
+    - Including Shop > Ad.
+- Inventory > Supplies
+    - Open your boxes
+- Shop > Common
+    - Buy 3 PvP Tickets for 3000 diamonds.
+    - Buy these tickets daily going forward!
+- Growth
+    - Growth
+        - Level up as needed per in-game Guide.
+        - Level up `CRIT RATE`
+    - Level Up
+        - Reset `Increase Stage Drop Rate` and `Increase Skill Book Drop Rate` for 600 diamonds.
+        - Use all of your Stat Points in ATK.
+    - Skills
+        - Level up your skills.
+- Summon
+    - Use all your weapon summon tickets.
+    - Use your diamonds on Armor. Get to Lv 9.
+    - You should have some God armors now, so equip them.
+    - Inventory > Equipment > Weapon
+        - Do not use the `Merge All` button.
+        - Merge what you need to level up your G1 weapon further.
+            - If you need more materials, summon more weapons.
+        - You may not have enough enchant stones to level it to 150, but level it as high as you can.
+- Arena > Doppelganger
+    - Equip skills: Rain of Sword, Piercing Blade, Phantom Blade, Summon Tornado
+    - Check `Auto Match` and play it until it ends.
+- Arena > PvP
+    - Equip skills: Rain of Sword, Piercing Blade, Phantom Blade, Summon Tornado
+    - Get to `Silver 1`.
+- Dungeon
+    - Pet Dungeon
+        - Clear up to 10-5.
+        - Replace `Bee` with `Crab` when you unlock it.
+        - Replace `Pig` with `Werewolf` when you unlock it.
+    - Insignia Dungeon
+        - Clear as far as you can.
+        - Level up your Ancient Insignia to 5.
+    - Emblem Dungeon
+        - Clear as far as you can.
+    - Breakthrough Dungeon
+        - Equip skills: Gravity Hole, Rain of Sword, Piercing Blade, Summon Tornado
+        - Clear as far as you can. At least to Lv5.
+    - Enchant Dungeon
+        - Clear as far as you can.
+- Inventory > Equipment > Weapon
+    - Level G1 sword to 150.
+    - Use some Enchant sweep tickets if you need.
+- Stage Breakthrough
+    - Set Chapter to `11` and Stage to `49`.
+- At this point, Day 4 Guide Quests should be complete except for `Day 5` task.
+- Summon > Armor
+    - Use the rest of your diamonds on Armor until Armor Summon Lv10. Use your summon tickets first.
+    - Equip the highest tier armors you have.
+- Clear 11-49 before moving onward.
+- Community > Guild
+    - Guild Shop
+        - Buy 2x Gold Chests
+        - Use them via Inventory > Supplies
+            - If you have accessory boxes, open them.
+            - Then equip them via Inventory > Accessory.
+            - No need to Transcend them, but any bonus is better than none.
+    - Guild Dungeon
+        - Equip skills: Rain of Sword, Piercing Blade, Charge Boom, Summon Tornado
+        - Clear as far as you can. You should be able to clear up to Stage 4.
+        - Claim your daily reward.
+- Growth
+    - Growth
+        - Level `CRIT RATE` to 400.
+        - Level `Super CRIT DMG` to 100.
+        - Level `CRIT DMG` to 200.
+        - Level `ATK` to 1500.
+        - Put the rest into `Super CRIT RATE`.
+    - Level Up
+        - Level up and put all points into ATK.
+- Stage Breakthrough
+    - Set Chapter to `11` and Stage to `50`.
+- Growth > Level Up
+    - Spend 300 diamonds to reset your ATK points.
+    - Level `Increase Stage Drop Rate` to 500.
+    - Level `Increase Skill Book Drop Rate` to 500.
+    - Level `Increase Accessory Chest Drop Rate` to 1000.
+- At this point, you can close the game. See you tomorrow!
+
+## Day 5  (175 - 185 minutes)
+- Collect your daily rewards.
+    - Including Shop > Ad.
+- Inventory
+    - Supplies
+        - Open your boxes.
+    - Accessory
+        - Upgrade your accessories.
+        - Equip your strongest ones, focusing on ATK increase.
+- Shop > Common
+    - Buy 3 PvP Tickets for 3000 diamonds.
+    - Reminder: Buy these tickets daily going forward!
+- Growth
+    - Growth
+        - Level up as needed per in-game Guide.
+        - Level up `ATK` to 2000.
+        - Level up `CRIT DMG` to 300.
+        - Level up `Super CRIT RATE` as high as you can.
+    - Level Up
+        - Reset `Increase Stage Drop Rate`, `Increase Skill Book Drop Rate`, and `Increase Accessory Chest Drop Rate` for 900 diamonds.
+        - Use all of your Stat Points in ATK.
+    - Skills
+        - Level up your skills.
+- Summon
+    - Use all your weapon summon tickets.
+    - Use diamonds to summon Armors. Get to Summon Lv12.
+    - Collect your summon level rewards.
+    - Use diamonds to summon Weapons to Lv15.
+- Inventory > Equipment
+    - Weapon
+        - Use the `Merge All` button multiple times to merge all that you can.
+        - Carefully merge your God weapons as needed to level up your G1 weapon further.
+            - If you need more materials, summon more weapons.
+        - You may not have enough enchant stones to level it to 200, but level it as high as you can.
+    - Gloves / Armor / Helmet
+        - Use the `Merge All` button multiple times to merge all that you can.
+        - Merge your God equipment manually.
+        - At this point, you should have enough for a full set of G2 gloves/armor/helmet. If not, summon a bit more.
+- Arena
+    - PvP
+        - Equip skills: Rain of Sword, Piercing Blade, Phantom Blade, Space Field, Summon Tornado.
+        - Get to `Gold 3`.
+    - Doppelganger
+        - Equip skills: Rain of Sword, Piercing Blade, Phantom Blade, Space Field, Summon Tornado.
+- Dungeon  (Round 1)
+    - Pet Dungeon
+        - Equip skills: Rain of Sword, Piercing Blade, Reckless Blast, Gravity Hole, Summon Tornado
+        - Clear up to 11-10.
+        - Replace `Giant Pig` with `Lizardman` when you unlock it.
+        - Replace `Giant Bee` with `Owlbear` when you unlock it.
+    - Treasure Dungeon
+        - Equip skills: Charge Boom, Rain of Sword, Piercing Blade, Reckless Blast, Summon Tornado
+        - Clear as far as you can.
+        - Shop > Package > Costume Package
+            - You should have just enough to buy the `Dinosaur Pajamas` costume.
+            - Collect it from your mailbox.
+    - Insignia Dungeon
+        - Equip skills: Rain of Sword, Piercing Blade, Gravity Hole, Phantom Blade, Summon Tornado
+        - Clear as far as you can.
+        - Growth > Insignia
+            - Level up to Ancient Insignia Lv 6.
+    - Enchant Dungeon
+        - Equip skills: Piercing Blade, Rain of Sword, Phantom Blade, Space Field, Summon Tornado
+        - Clear as far as you can.
+- Inventory > Equipment > Weapon
+    - Upgrade your G1 sword to 200.
+    - Use some Enchant sweep tickets if needed. Should not need much more than 5.
+    - Merge as necessary to get your G1 to 200 and unlock all option slots.
+    - Click `Change Option`, then `Auto Change`. Check `Upgrade Option ATK` and `Super CRIT DMG`, then check `Auto Change of all Option Slots`, and click `Auto Change`.
+        - Try to save 300K dice.
+        - If you don't manage to get all 4 slots filled, that's OK, just stop it.
+- Dungeon  (Round 2)
+    - Pet Dungeon
+        - Clear up to 12-10.
+        - Replace `Lizardman` with `Turtle` when you unlock it.
+    - Emblem Dungeon
+        - Equip skills: Piercing Blade, Rain of Sword, Gravity Hole, Space Field, Summon Tornado
+        - Clear up to 24 Fl.
+        - Sweep to get `Knight Emblem`. Should be 21 tickets. Get it via Growth > Emblem.
+    - Treasure Dungeon
+        - Clear up to 25 Fl.
+    - Insignia Dungeon
+        - Clear as far as you can.
+        - Use your sweep ticket at intervals of 5. Once you unlock Ancient Insignia Lv8, you can use them all.
+        - Upgrade your Ancient Insignia as far as you can. It's a bit of an RNG battle, but getting to Lv15 would be great!
+            - When merging, start with Red and Purple shards. Keep a ratio of Red and Purple to the other 2 colors at 1 to 2, since the other 2 colors have two Insignias that require them.
+- Growth > Upgrade
+    - Equip skills: Piercing Blade, Rain of Sword, Phantom Blade, Reckless Blast, Summon Tornado
+    - Your crit rates are not at 100%, so if you get really bad RNG, you may need more than 1 attempt.
+- Inventory > Equipment > Skin I
+    - Select `Hero of Legend`.
+    - Click `Change Option`, then `Auto Change` in the bottom left. Check `PEN`, `ACU`, `Upgrade Option ATK`, and `Increase EXP`. Check the `Auto Change of all Option Slots` and click the orange `Auto Change` button.
+    - You should be able to get all 5 slots. If you're down to 100K, simply `Stop` it and uncheck all 4 of the options and try to get all slots filled.
+- Dungeon  (Round 3)
+    - Treasure Dungeon
+        - Clear 26 Fl.
+    - Enchant Dungeon
+        - Clear as far as you can.
+- Inventory > Equipment > Gloves
+    - Upgrade up your G2 glove until you get 14000 PEN. Around level 20. You should not need to use Enchant sweep tickets for this.
+- Stage Breakthrough
+    - Equip skills: Chain Dash, Summon Lightning, Reckless Blast, Rain of Sword, Summon Tornado
+    - Set Chapter `13`, Stage `24`.
+    - After clearing 12-25
+        - Claim your free `Special Free Dungeon Package` from the Shop. Do not use it!
+        - Claim the 1000 PEN item from Quest. Use it in Inventory > Supplies.
+    - After clearing 12-50, claim your free weekly package from the `Special Shop` in the `Resource` tab.
+- Clear 13-24 before proceeding any further.
+- Summon > Accessories
+    - At this point, collect your rewards. You should have over 1 million diamonds if you did not overspend.
+    - Use all of your diamonds on Accessory summons.
+    - Claim your summon rewards.
+- Inventory > Accessory
+    - Upgrade all your Magic-tier accessories to max 6-stars in `Ring`, `Earring`, and `Hairpin`. Do not Transcend them.
+    - Click on one accessory, then click `Merge`.
+        - Unlock all the Magic-, Rare-, Epic-, and Legendary-tier accessories.
+        - Lock all the Mythical-tier accessories.
+        - Click `Auto Register` and `Merge`.
+            - Repeat until all the accessories are merged. This is a tedious process.
+            - `Auto Merge` feature will be unlocked later in the game.
+            - Use the Reset button if you are "stuck".
+    - Upgrade your Mythical accessories, if applicable.
+    - Equip your Mythical accessories. Any combination is fine.
+        - Ideally, you would have enough for a full set of 9 Mythicals. If not, use a Legendary to fill a slot.
+- Inventory > Equipment > Gloves
+    - Upgrade your G2 glove until you have 16000 PEN.
+- Stage Breakthrough
+    - Set Chapter `13`, Stage `49`.
+    - After clearing 13-25, collect your 1000 accessory summon tickets from Guide Quest and use them.
+        - Repeat the merging process again for the newly summoned accessories.
+        - Swap in any Mythical accessories over Legendary accessories, if applicable.
+- Dungeon  (Round 4)
+    - Pet Dungeon
+        - Clear up to 13-10.
+        - Claim the Armor summon tickets from Guide Quest and use them.
+    - Cursed Tower
+        - Equip skills: Piercing Blade, Rain of Sword, Phantom Blade, Reckless Blast, Gravity Hole
+        - Clear up to Stage 2.
+    - Breakthrough Dungeon
+        - Equip skills: Rain of Sword, Piercing Blade, Gravity Hole, Reckless Blast, Summon Tornado
+        - Clear as far as you can. For guide reference, got to Lv12.
+- At this point, Day 5 Guide Quests should be complete except for `Day 6` task.
+- Community > Guild > Shop
+    - Buy 1 Enchant Stone Ticket, Pet Ticket, Insignia Ticket, and PvP Ticket
+        - Notes:
+            - Random Chest is good, but the outcome is random. Thusly, for the purpose of this guide, none will be bought in week 1.
+            - Emblem Ticket is **very** good, but the next Emblem is a long way away, so the immediate value is low. When guild dungeon is higher level and you get higher amounts, you should buy Emblem Ticket daily.
+- Growth > Level Up
+    - Spend 300 diamonds to reset your ATK points.
+    - Level `Increase Stage Drop Rate` to 500.
+    - Level `Increase Skill Book Drop Rate` to 500.
+    - Level `Increase Accessory Chest Drop Rate` to 1000.
+- At this point, you can close the game. See you tomorrow!
+
+## Day 6  (50 - 60 minutes)
+- Collect your daily rewards
+    - Include Shop > Ad
+    - Include Shop > Common
+- Inventory > Supplies
+    - Open all your chests
+    - If you have `[God] Skill Book Choice Chest`, use them on whichever skill is closer to upgrade.
+    - Use your Legendary Accessory Choice Chest. On any is fine.
+    - Do not use your Mythical Accessory Choice Chest.
+- Growth
+    - Growth
+        - Level up as needed per in-game Guide.
+        - Level up `Super CRIT RATE`. You should have enough to max it.
+        - Level up `ATK` to 2500.
+        - Level `CRIT DMG` with any remaining Gold.
+    - Level Up
+        - Reset `Increase Stage Drop Rate`, `Increase Skill Book Drop Rate`, and `Increase Accessory Chest Drop Rate` for 900 diamonds.
+        - Use all of your Stat Points in ATK.
+    - Skill
+        - Upgrade your skills
+- Community > Guild > Shop
+    - Buy 1 Enchant Ticket, Insignia Ticket, and PvP Ticket.
+- Arena
+    - PvP
+        - Skipped. Unlikely to get Gold 2 anyway.
+    - Doppelganger
+        - Auto Match. Does not matter if you lose. It's RNG.
+- Summon
+    - Weapon
+        - Use your tickets.
+    - Armor
+        - Use your diamonds. Get to Lv14.
+    - Accessory
+        - Use the rest of your diamonds on Accessory summons.
+- Dungeon  (Round 1)
+    - Enchant Dungeon
+        - Clear as far as you can.
+    - Treasure Dungeon
+        - Clear as far as you can.
+- Inventory > Equipment
+    - Weapon
+        - Upgrade G1 to Lv250. Use Enchant Sweep Tickets as needed.
+        - Upgrade your G4 to Lv200.
+        - Click `Change Option`, then `Auto Change` in the bottom left. Check `Auto Change of all Option Slots` and click the orange `Auto Change` button.
+        - Upgrade your G3 to Lv200.
+        - Click `Change Option`, then `Auto Change` in the bottom left. Check `Auto Change of all Option Slots` and click the orange `Auto Change` button.
+    - Gloves / Armor / Helmet
+        - Use `Merge All` button.
+        - Merge your God equipments as necessary to get G1.
+            - You may not get every armor piece to G1. Per the guide, Gloves and Armor are G1 and Helmet is G2.
+        - Upgrade your Gloves until you have 27000 PEN.
+- Inventory > Accessory
+    - Merge your accessories.
+    - Upgrade your Mythical accessories.
+    - Replace your accessories to stronger ones as needed.
+    - You can Transcend the ones you use if you have Enchant Stones.
+- Pet
+    - Use Baphomet, Turtle, Owlbear, Lizardman, Angry Orc
+- Dungeon  (Round 2)
+    - Pet Dungeon
+        - Equip skills: Piercing Blade, Rain of Sword, Phantom Blade, Gravity Hole, Summon Tornado
+        - Clear 14-10.
+        - Replace `Angry Orc` with `Kilin`.
+        - Use all your Pet Sweep Tickets.
+        - Claim and use the Guide Quest tickets.
+    - Enchant Dungeon
+        - Clear as far as you can. At least Chapter 30. Claim and use the Guide Quest tickets.
+    - Treasure Dungeon
+        - Clear as far as you can.
+    - Emblem Dungeon
+        - Clear as far as you can.
+    - Insignia Dungeon
+        - Clear as far as you can.
+    - Breakthrough Dungeon
+        - Clear as far as you can.
+- Pet
+    - Upgrade each Magic Pet to 6-stars. Click `Change Option`, then `Auto Change` in the bottom left. Check `Auto Change of all Option Slots` and click the orange `Auto Change` button.
+    - Click `Pet Soul` tab.
+        - Click on any Pet, then `Merge`. Unlock the Magic Pets, check the `Auto Merge` at the bottom, check `Magic`, then `Merge` and `Continue`.
+    - Upgrade your other Pets as far as you can. It is unlikely you will get them to max upgrade.
+- Stage Breakthrough
+    - Set Chapter `14`, Stage `49`.
+- Today's Guide Quest tasks aren't done, but that's OK. They don't expire.
+- Growth > Level Up
+    - Spend 300 diamonds to reset your ATK points.
+    - Level `Increase Stage Drop Rate` to 500.
+    - Level `Increase Skill Book Drop Rate` to 500.
+    - Level `Increase Accessory Chest Drop Rate` to 1000.
+- At this point, you can close the game. See you tomorrow!
+
+## Day 7  (150 minutes)
+- Collect your daily rewards
+    - Include Shop > Ad
+    - Include Shop > Common
+- Inventory > Supplies
+    - Open all your chests
+    - If you have `[God] Skill Book Choice Chest`, use them on whichever skill is closer to upgrade.
+- Growth
+    - Growth
+        - Level up as needed per in-game Guide.
+        - Level up `ATK` to 3500.
+        - Level up `CRIT DMG` to `450`, if it's not there already.
+        - Put the rest of your gold into `Super CRIT DMG`.
+    - Level Up
+        - Reset `Increase Stage Drop Rate`, `Increase Skill Book Drop Rate`, and `Increase Accessory Chest Drop Rate` for 900 diamonds.
+        - Use all of your Stat Points in ATK.
+    - Skill
+        - Upgrade your skills
+- Summon
+    - Accessory
+        - Get to Lv11.
+    - Weapon
+        - Get to Lv16.
+- Inventory
+    - Accessory
+        - Merge your accessories, and upgrade Mythical accessories as applicable.
+    - Supplies
+        - Use your Mythical Accessory Choice Chest on `Slime Earring`. At most, you need to use 12. It depends if you managed to get any through summons or merges.
+    - Accessory
+        - Upgrade your `Slime Earring` and equip it. Transcend as possible.
+        - For Ring, equip one that gives Accessory DEF.
+        - For Hairpin, equip one that gives Accessory HP.
+- Arena
+    - Doppelganger
+        - Auto Match. Does not matter if you lose. It's RNG.
+    - PvP
+        - Get to `Gold 2`.
+        - You should have enough without getting more PvP Tickets; however, if you must, buy one from the Guild Shop, and some from Shop > Mileage tab.
+- Community > Guild
+    - Shop
+        - Buy 1 Enchant Ticket, Pet Ticket, and Insignia Ticket
+            - If you had bought a PvP Ticket, skip the Pet Ticket.
+    - Dungeon
+        - Clear as far as you can.
+- Shop > Package > Costume Package
+    - Buy `Guan Yu`.
+- Dungeon  (Round 1)
+    - Enchant Dungeon
+        - Clear as far as you can.
+    - Pet Dungeon
+        - Use your sweep tickets.
+        - Upgrade your Pets if possible.
+    - Treasure Dungeon
+        - Clear as far as you can.
+- Inventory > Accessory
+    - Get `Slime Earring` to 3-stars Transcended.
+- Stage Breakthrough
+    - Set Chapter to `14`, Stage to `50`.
+    - Clear it.
+- Growth > Ego Upgrade
+    - Equip skills: Piercing Blade, Rain of Sword, Phantom Blade, Reckless Blast, Summon Tornado
+    - If your crit RNG is bad, you may need more than 1 attempt.
+- Inventory > Ego
+    - Click on `Upgrade Ego` and get it to max level. If you need to merge some God weapons, do as necessary.
+    - If you need to summon more weapons, do so, but do not summon more than you need.
+    - Do not exceed 120 EXP. The excess EXP will be wasted.
+- Inventory > Equipment > Weapon
+    - If you did not need to merge weapons to max Ego EXP, do one merge to complete daily mission.
+- Summon > Accessory
+    - Claim the 2000 accessory summon tickets from Guide Quest and use them.
+    - Merge your accessories; upgrade your accessories; equip/swap as needed.
+- Inventory > Accessory
+    - Equip the following:
+        - Ring: `Oread Ring`, `Mammon Ring`, `Thanatos Ring`
+        - Earring: `Blood Ruby Earring`, `Cat's Eye Earring`, `Slime Earring`
+        - Hairpin: `Persephone Pin`, `Emerald Pin`, `Athena Hairpin`
+    - For the 9 accessories mentioned above, if necessary, use some of your Mythical Accessory Choice Crates to upgrade them to minimum 1-star. If they are 1-star or higher, do not use your Mythical Accessory Choice Crates on them.
+    - Likewise, for the 9 accessories mentioned above, Transcend them to 1-star. Use Enchant tickets as needed.
+- Pet
+    - You need 14,000 ACU. If you do not have that, use the following setup:
+        - Orc, Angry Orc, Lizardman, Turtle, Kilin
+- Dungeon  (Round 2)
+    - Emblem Dungeon
+        - Clear as far as you can, at least 32 Fl.
+        - Claim the Guide Quest reward.
+    - Insignia Dungeon
+        - Clear as far as you can, at least 33 Fl.
+        - Do **not** claim the Guide Quest reward for this one at this time.
+        - Use all of your Insignia sweep tickets.
+- Growth > Insignia
+    - Upgrade to Ancient Insignia Lv20.
+        - When your Ancient Insignia is level 19, you can claim the Guide Quest reward. You should have enough to get to Lv20 regardless, but this is slightly more efficient because the merge success rate goes down as you level up.
+- Summon > Armor
+    - Use your tickets first, then use diamonds as necessary to complete your G1 set for Gloves, Armor, and Helmet. Please take merging into account.
+- Stage Breakthrough
+    - Set skills to: Charge Boom, Reckless Blast, Rain of Sword, Piercing Blade, Summon Tornado
+    - Set Chapter to `15`, Stage to `50`.
+    - Clear it.
+- Shop > Common
+    - Buy 2 Raid Tickets.
+- Inventory
+    - Supplies
+        - Open your Magic Figure Chest.
+        - Use your `Elixir of Accuracy`, claimed from Quest upon clearing 15-50.
+    - Figure
+        - Equip any of the Magic Figures. Does not matter which one you pick. Do this for each of the three categories: Monster, Master, Costume.
+- Raid
+    - Equip skills: Piercing Blade, Rain of Sword, Phantom Blade, Space Field, Summon Tornado
+    - Collect 10 Raid Tickets from Special Mission. You should have 18. Use 10 of them.
+        - The goal is to fill as many of your Figure slots as possible, at least Magic-, Rare-, and Epic-tier for each of the three categories.
+        - After the Raid, go to Inventory > Supplies and open all of your `Figure Chest` and `Ancient Relic Chest`. You can open all your chests.
+            - If you get Ancient Relic Choice Chest, you can pick whatever you want.
+        - As you get `Ancient Relics`, upgrade them via Relic > Ancient Relic.
+        - Claim the 20 Magic Figure boxes from Special Mission, and open them.
+- Inventory > Figure
+    - Go through your Magic figures in each of the 3 categories, and swap out to those with `Special Equipped Effect` in the following priority:
+        - God-tier `CRIT DMG`
+        - God-tier `Super CRIT DMG`
+        - God-tier `Upgrade Figure ATK`
+        - Mythical-tier `CRIT DMG`
+        - Mythical-tier `Super CRIT DMG`
+        - Mythical-tier `Upgrade Figure ATK`
+        - Special Mention: God-tier `Increase EXP`. Keep one with this effect. Lock it.
+        - Note: `Increase Gold` is not needed.
+    - If you have none in the above list, equip any.
+    - If you have multiples with the same Special Effect(s), choose the one with more blue orbs. The blue orbs represent the amount of Option slots the Figure has.
+    - After that is done, start leveling your Magic Figures one level at a time. Since the `Upgrade Success Rate` does go down, you may want to level your 3 Magic Figures in sequence, one or two levels at a time depending on your rate. Start with Monster, then Costume, then Master.
+    - It would be great if you can get at least one of your Magic Figure to Lv8 to unlock the Special Effect.
+    - Do the same upgrade for your Rare, Epic, and Legendary Figure, if applicable.
+- Inventory > Equipment > Glove
+    - Upgrade your G1 Glove until you have 31000 PEN.
+- Title > Wanderer
+    - Level it up. It's the first Title that gives a boost to something, in this case EXP, which is valuable.
+- Dungeon  (Round 3)
+    - Enchant Dungeon
+        - Swap `Orc` and `Angry Orc` with `Owlbear` and `Baphomet`.
+        - Clear as far as you can.
+        - Swap back to `Orc` and `Angry Orc` afterward.
+    - Treasure Dungeon
+        - Clear as far as you can.
+    - Breakthrough Dungeon
+        - Clear as far as you can. You should be able to clear Lv20.
+    - Cursed Tower
+        - Clear Stage 3.
+- Growth > Level Up
+    - Spend 300 diamonds to reset your ATK points.
+    - Level `Increase Stage Drop Rate` to 500.
+    - Level `Increase Skill Book Drop Rate` to 500.
+    - Level `Increase Accessory Chest Drop Rate` to 1000.
+- Week 1 is over! Guide Quests are completed! 15-50 reached. At this point, you can close the game. See you in Week 2.
+
+Here's my stats, inventory, and progression at the end of Week 1.
+
+![](https://b.l3n.co/i/BRBdWH.png) ![](https://a.l3n.co/i/BRqvUe.png)
+![](https://b.l3n.co/i/BRqPnK.png) ![](https://c.l3n.co/i/BRqhn5.png)
