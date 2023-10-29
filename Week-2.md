@@ -14,6 +14,7 @@ Please keep the following in mind going forward. This guide will no longer infor
 - Push Dungeon floors as you are able.
 - Push Guild Boss and Guild Dungeon as you are able.
 - Level up your Titles using Fame for benefits. Do not level Titles that do not give bonuses; the diamond rewards are not worth it.
+	- Start with ACU/PEN titles when you unlock them. EXP and Gold are good too.
 - Feed weapons to increase Ego EXP. Do not use your armors.
 
 ## Notes for this week:
@@ -50,7 +51,7 @@ Please keep the following in mind going forward. This guide will no longer infor
 - Push to 19-49
 
 ## Day 2
-- Buy Costume:
+- Buy Costume
     - Witch Girl
 - Get owned effects for G1 gloves, armor, and helmet
     - Gloves should be PEN.
@@ -69,4 +70,18 @@ Please keep the following in mind going forward. This guide will no longer infor
     - Queen Ant
         - This fight can depend a little on Hyper CRIT RNG.
         - Per the guide, took 2 attempts. It should not take more than a handful of attempts. Feel free to come back to this one next day.
+        - Start sweeping Pets. Get them all upgraded and get their Owned Effect.
 - Push to 23-49.
+
+## Day 4
+- Buy Costume
+	- Nine Tailed Fox
+- Get `Total Weapon Upgrade Lv` to 4.
+	- Do the same for Gloves, Armor, and Helmet.
+	- Going forward, slowly level this up. This guide will not mention it again.
+- Unlock Sword of Ego 4.
+	- Upgrade it as much as you can.
+- Push to 24-49.
+	- Buy Genesis Stone from the Shop for 10K diamonds.
+		- Do this daily.
+- Transcend Pets that give Pet sweep. Start with Owlbear.
