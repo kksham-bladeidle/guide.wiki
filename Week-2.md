@@ -22,7 +22,7 @@ Please keep the following in mind going forward. This guide will no longer infor
 - Do not use your Raid tickets until 25-50.
 - For Growth stats, you may follow these if you have no clear plan or preference.
     - ATK: Prioritize to Lv10,000.
-    - HP: Level up as the in-game guide says.
+    - HP: Level up as the in-game quest says.
     - DEF: Level up as needed to match HP's Level Up cost.
     - CRIT DMG: Approximately a 15:1 ratio in levels between ATK:CRIT DMG.
     - Super CRIT DMG: Level up as needed to match CRIT DMG's Level Up cost.
