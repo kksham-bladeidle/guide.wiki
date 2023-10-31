@@ -282,7 +282,7 @@ Highly recommended to have at least 90 minutes of time, ideally 120 minutes, tha
 - Summon > Armor
     - Use the rest of your diamonds on Armor until Armor Summon Lv10. Use your summon tickets first.
     - Equip the highest tier armors you have.
-- Clear 11-49 before moving onward.
+- Clear 11-25 before moving onward.
 - Community > Guild
     - Guild Shop
         - Buy 2x Gold Chests
