@@ -86,3 +86,36 @@ Please keep the following in mind going forward. This guide will no longer infor
 	- Buy Genesis Stone from the Shop for 10K diamonds.
 		- Do this daily.
 - Transcend Pets that give Pet sweep. Start with Owlbear.
+
+## Day 5
+- None
+	- Since we'll get 10,000 accessory summon tickets from Special Attendance tomorrow, today will be a free day. There's not a whole lot of substantial progress to make anyway, so we'll do a big push tomorrow instead.
+	- Don't forget to do all your daily tasks.
+
+## Day 6
+- Summon Accessory
+	- Use the free 1000 summon tickets. Do not use diamonds.
+	- Claim the God Accessory Choice Chests, but do not use them.
+	- Upgrade and transcend your accessories.
+- Max upgrade Sword of Ego 4.
+	- If you're unlucky and cannot max it, that's fine. Upgrade it as far as you can. Remember to max it later.
+	- Up until now, there is no recommendation to roll any option slots on Sword of Ego, and you still don't need to. None were rolled per this guide. However, if you need a bit of help, you may roll some, but do not spend too much dice on this.
+- Push to 25-50.
+- Use all your Raid tickets in Raid Lv3.
+	- Auto Match it. This will take a while.
+	- Claim more Raid tickets from Special Missions as you play through your Raid missions.
+- Get Upgrade:
+	- Goddess of Justice
+	- Get Owned Effect. Go with `Option ATK` and `ACU` and/or `PEN`.
+- Get Pet:
+	- Desert Alligator
+- Unlock Sword of Ego 5.
+	- My stats for clearing it. These are near-minimum stats to beat it. You may need a few attempts if you use these depending on RNG. I did not use my EXP or gold crates from Cursed Tower, but if you did use them, this shouldn't be too bad because those crates boost your gold and level, which should get you to Lv10k+. At that point, you unlock `Level ATK` which is a new multiplier. That will help a lot if you're having damage issues.
+	  ![](https://c.l3n.co/i/BpXHt9.png)
+- Buy Costume:
+	- Welsh Corgi
+- Clear Breakthrough Lv 43 minimum.
+	- This is a special mention because Lv43 onward unlocks enchant stone rewards.
+	- Continue to make progress in all of your dungeons going forward. Aside from key points in Pet Dungeon and Emblem Dungeon progress, there will be no more mentions of them.
+- Push to 28-49.
+	- Compared to the other days this week, today has been a long day. Getting to this point would've taken a lot of time. If you don't have time to push to 28-49, that is fine. Try to get to 27-50 to unlock two extra workers. If not that, then minimum is 26-25 so you can farm 25-50 offline for the Mythical accessory chests.
