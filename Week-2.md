@@ -15,7 +15,7 @@ Please keep the following in mind going forward. This guide will no longer infor
 - Push Guild Boss and Guild Dungeon as you are able.
 - Level up your Titles using Fame for benefits. Do not level Titles that do not give bonuses; the diamond rewards are not worth it.
 	- Start with ACU/PEN titles when you unlock them. EXP and Gold are good too.
-- Feed weapons to increase Ego EXP. Do not use your armors.
+- Feed weapons to increase Ego EXP. Do not feed your armors.
 
 ## Notes for this week:
 - Whenever you are able to, get `General Emblem`.
@@ -31,6 +31,7 @@ Please keep the following in mind going forward. This guide will no longer infor
 - For Insignia, level it up as get the resources.
 - If offline farming:
     - Remember to reset your Level Up skills to farm skills when you log off for the day.
+    - Buy the EXP and Gold chests from Guild Shop when you can.
 
 ## Day 1
 - Max the Level Up skill `Upgrade Final ATK`.
@@ -47,7 +48,7 @@ Please keep the following in mind going forward. This guide will no longer infor
     - Cerberus 
 - Get Upgrade:
     - Mythical Hero Skin
-    - Get Owned Effect. Go with `Option ATK` and either `ACU` or `PEN` depending on which you need more of.
+    - Get Owned Effect. Go with `Option ATK` and `ACU` and/or `PEN`.
 - Push to 19-49
 
 ## Day 2
@@ -64,7 +65,7 @@ Please keep the following in mind going forward. This guide will no longer infor
 - Max upgrade Sword of Ego 3.
 - Get Upgrade:
     - Messenger of God
-    - Get Owned Effect. Go with `Option ATK` and either `ACU` or `PEN` depending on which you need more of.
+    - Get Owned Effect. Go with `Option ATK` and `ACU` and/or `PEN`.
 - Get Pet:
     - Saurs
     - Queen Ant
