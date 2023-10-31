@@ -8,3 +8,12 @@
 * Online requires you to keep the game open. Offline is with the game app closed.
 * Offline clears the second of your three repeatable stages at a fixed clear time of 26 seconds.
 * Online can be more efficient than offline if you can clear your stage faster than 22 seconds, accounting for the 3 seconds of transition time. However, due to the added stress and electricity needed to keep the game open, it is recommended to keep your clear time under 15 seconds to justify online over offline. To do this, you should avoid pushing too far such that your damage is insufficient to kill enemies quickly enough.
+
+## PEN and ACU
+PEN affects your damage. If you have less than the recommended amount, even by 1 point, your damage is halved.
+
+ACU affects your chance to hit an enemy. If you have less than the recommended amount, you may miss your attacks. This is scaled based on the difference between your ACU and the recommended amount. The more ACU you are behind, the higher chance you can miss.
+
+In both cases, it is possible to clear content with less PEN/ACU than the recommended values. In the early game, being behind PEN is fine if you can double your damage to offset the damage cut.
+
+For **online** farming, being behind ACU is worse than PEN. If you have enough damage to offset the PEN penalty, being behind on PEN is okay. However, being behind on ACU will mess up your clear time and skill rotations, making farming inefficient.
