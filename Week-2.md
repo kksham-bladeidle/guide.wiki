@@ -94,7 +94,7 @@ Please keep the following in mind going forward. This guide will no longer infor
 
 ## Day 6
 - Summon Accessory
-	- Use the free 1000 summon tickets. Do not use diamonds.
+	- Use the free 10,000 summon tickets. Do not use diamonds.
 	- Claim the God Accessory Choice Chests, but do not use them.
 	- Upgrade and transcend your accessories.
 - Max upgrade Sword of Ego 4.
