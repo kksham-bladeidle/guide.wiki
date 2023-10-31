@@ -277,7 +277,7 @@ Highly recommended to have at least 90 minutes of time, ideally 120 minutes, tha
     - Level G1 sword to 150.
     - Use some Enchant sweep tickets if you need.
 - Stage Breakthrough
-    - Set Chapter to `11` and Stage to `49`.
+    - Set Chapter to `11` and Stage to `25`.
 - At this point, Day 4 Guide Quests should be complete except for `Day 5` task.
 - Summon > Armor
     - Use the rest of your diamonds on Armor until Armor Summon Lv10. Use your summon tickets first.
