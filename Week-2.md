@@ -114,6 +114,7 @@ Please keep the following in mind going forward. This guide will no longer infor
 	  ![](https://c.l3n.co/i/BpXHt9.png)
 - Buy Costume:
 	- Welsh Corgi
+	- This is not a super important buy for today. If you are just short because of one Treasure Dungeon and/or Guild Dungeon clear, do not worry. Buy it whenever you can.
 - Clear Breakthrough Lv 43 minimum.
 	- This is a special mention because Lv43 onward unlocks enchant stone rewards.
 	- Continue to make progress in all of your dungeons going forward. Aside from key points in Pet Dungeon and Emblem Dungeon progress, there will be no more mentions of them.
