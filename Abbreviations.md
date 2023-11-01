@@ -20,7 +20,7 @@
 The letter system can be found in-game by clicking on your profile at the top-left corner, then clicking on the question mark button.
 
 - **K** - $10^3$
-- **M** -$10^6$
+- **M** - $10^6$
 - **G** - $10^9$
 - **T** - $10^{12}$
 - **P** - $10^{15}$
