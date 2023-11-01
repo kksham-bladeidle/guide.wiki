@@ -104,6 +104,7 @@ Please keep the following in mind going forward. This guide will no longer infor
 - Use all your Raid tickets in Raid Lv3.
 	- Auto Match it. This will take a while.
 	- Claim more Raid tickets from Special Missions as you play through your Raid missions.
+	- You can refer back to Week 1, Day 7 for Special Effect priority.
 - Get Upgrade:
 	- Goddess of Justice
 	- Get Owned Effect. Go with `Option ATK` and `ACU` and/or `PEN`.
