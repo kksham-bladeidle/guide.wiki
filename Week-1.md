@@ -1,4 +1,4 @@
-Highly recommended to have at least 90 minutes of time, ideally 120 minutes, that you can dedicate to the game each day upon starting the game. For the first week, average expected play time is 120 minutes per day to get through all the tasks. If you do not have enough time, you can pick up where you left off later; however, doing so may derail your pacing with the guide. Please make your own adjustments. The first week of the game is a very busy time and will be the only week broken up into individual days in this guide.
+Highly recommended to have at least 90 minutes of time, ideally 120 minutes, that you can dedicate to the game each day upon starting the game. For the first week, average expected play time is 120 minutes per day to get through all the tasks. If you do not have enough time, you can pick up where you left off later; however, doing so may derail your pacing with the guide. Please make your own adjustments.
 
 ## Day 1  (75 - 90 minutes)
 - Click the `Buff` button. Alternatively, purchase the Ad Free package in Shop.
