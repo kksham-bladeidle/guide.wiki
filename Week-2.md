@@ -1,21 +1,26 @@
 ## Important Notice
 Week 2 onward is no more hand-holding. The main things to do will be listed, but you must fill in and optimize as you go. For example, if you need Enchant Stones, you should get as far as you can in Enchant Stone Dungeon before sweeping. Additionally, you must figure out allocating resources to ACU and/or PEN to meet the requirements on your own. PEN is the more important requirement of the two. Lacking a single PEN stat will reduce your DMG by half. Lacking ACU may result in missing some attacks, but as long as your ACU is not too far behind, you won't miss too many hits.
 
-Please keep the following in mind going forward. This guide will no longer inform you or remind you to do any of them.
-- This guide is written from an offline farming point-of-view. As you may know, online farming is way more efficient than offline farming. You may use this guide for online farming; however, you are advised to refrain from pushing stages unless you can maintain a 15s or less clear time.
+Please keep the following tasks in mind going forward. This guide will not inform you or remind you to do any of them after this point.
+
+#### Daily Tasks
 - Complete your daily missions.
 - Get your Shop > Ad rewards daily.
 - Buy PvP and Raid tickets from Shop > Common daily.
 - Buy PvP tickets using your mileage points via Shop > Mileage when applicable.
 - Buy PvP and Emblem tickets from the Guild Shop daily. Use the rest of your Guild Coin as you see fit.
-- Use your PvP tickets when you have enough to advance to the next tier.
-    - Assume you get 7 points per ticket.
-- Always level up your Growth stats as needed per the in-game Guide.
+- Level up your Growth stats as needed per the in-game Guide.
 - Push Dungeon floors as you are able.
 - Push Guild Boss and Guild Dungeon as you are able.
 - Level up your Titles using Fame for benefits. Do not level Titles that do not give bonuses; the diamond rewards are not worth it.
 	- Start with ACU/PEN titles when you unlock them. EXP and Gold are good too.
-- Feed weapons to increase Ego EXP. Do not feed your armors.
+- After unlocking `Mine`, remember to collect your resources.
+	- Mine can hold up to 48 hours of resources. It's better to get into the habit of collecting them daily instead of every other day so you don't forget.
+
+#### Conditional Tasks
+- Use your PvP tickets when you have enough to advance to the next tier.
+    - Assume you get 7 points per ticket.
+- Feed weapons when you want to increase Ego EXP. Do not feed your armors.
 
 ## Notes for this week:
 - Whenever you are able to, get `General Emblem`.
@@ -33,7 +38,7 @@ Please keep the following in mind going forward. This guide will no longer infor
     - Remember to reset your Level Up skills to farm skills when you log off for the day.
     - Buy the EXP and Gold chests from Guild Shop when you can.
 
-## Day 1
+## Day 8
 - Max the Level Up skill `Upgrade Final ATK`.
 - For your Figures, fill out all Mythical and God slots. Heaven slots are not available yet.
     - Go to Raid > Market and buy any you need. Buy the cheapest ones. If you need to fill all 9 slots, this will cost 400k diamonds.
@@ -51,7 +56,7 @@ Please keep the following in mind going forward. This guide will no longer infor
     - Get Owned Effect. Go with `Option ATK` and `ACU` and/or `PEN`.
 - Push to 19-49
 
-## Day 2
+## Day 9
 - Buy Costume
     - Witch Girl
 - Get owned effects for G1 gloves, armor, and helmet
@@ -61,7 +66,7 @@ Please keep the following in mind going forward. This guide will no longer infor
 - Get Sword of Ego 3.
 - Push to 20-50
 
-## Day 3
+## Day 10
 - Max upgrade Sword of Ego 3.
 - Get Upgrade:
     - Messenger of God
@@ -74,7 +79,7 @@ Please keep the following in mind going forward. This guide will no longer infor
         - Start sweeping Pets. Get them all upgraded and get their Owned Effect.
 - Push to 23-49.
 
-## Day 4
+## Day 11
 - Buy Costume
 	- Nine Tailed Fox
 - Get `Total Weapon Upgrade Lv` to 4.
@@ -87,12 +92,12 @@ Please keep the following in mind going forward. This guide will no longer infor
 		- Do this daily.
 - Transcend Pets that give Pet sweep. Start with Owlbear.
 
-## Day 5
+## Day 12
 - None
 	- Since we'll get 10,000 accessory summon tickets from Special Attendance tomorrow, today will be a free day. There's not a whole lot of substantial progress to make anyway, so we'll do a big push tomorrow instead.
 	- Don't forget to do all your daily tasks.
 
-## Day 6
+## Day 13
 - Summon Accessory
 	- Use the free 10,000 summon tickets. Do not use diamonds.
 	- Claim the God Accessory Choice Chests, but do not use them.
@@ -121,3 +126,7 @@ Please keep the following in mind going forward. This guide will no longer infor
 	- Continue to make progress in all of your dungeons going forward. Aside from key points in Pet Dungeon and Emblem Dungeon progress, there will be no more mentions of them.
 - Push to 28-49.
 	- Compared to the other days this week, today has been a long day. Getting to this point would've taken a lot of time. If you don't have time to push to 28-49, that is fine. Try to get to 27-50 to unlock two extra workers. If not that, then minimum is 26-25 so you can farm 25-50 offline for the Mythical accessory chests.
+
+## Day 14
+- None
+	- Catch up on anything that weren't complete in prior days this week.
