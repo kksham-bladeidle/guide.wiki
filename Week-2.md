@@ -17,10 +17,14 @@ Please keep the following tasks in mind going forward. This guide will not infor
 - After unlocking `Mine`, remember to collect your resources.
 	- Mine can hold up to 48 hours of resources. It's better to get into the habit of collecting them daily instead of every other day so you don't forget.
 
-#### Conditional Tasks
+#### Other Tasks
 - Use your PvP tickets when you have enough to advance to the next tier.
     - Assume you get 7 points per ticket.
+- Use your Raid tickets.
 - Feed weapons when you want to increase Ego EXP. Do not feed your armors.
+- Push as far as you can in Guild Rumble Dungeon as you get stronger.
+	- Skills: Rain of Sword, Piercing Blade, Summon Tornado, Space Field, Charge Boom
+	- Remember to claim your rewards, and use them, as you unlock them.
 
 ## Notes for this week:
 - Whenever you are able to, get `General Emblem`.
