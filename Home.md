@@ -7,5 +7,41 @@ This guide is paced for 100% free-to-play, which includes no Ad Skip Package, an
 - [[Abbreviations]]
 
 ## Guide
-- [[Week 1]]
-- [[Week 2]]
+
+### Phase 1 - Getting Started
+The first two weeks of the game is a very busy time and will be the only weeks broken up into individual days in this guide. 
+
+- [Week 1](Week-1)
+	- G1 set
+	- Lv250 G1 weapon
+	- 100% CRIT rate
+	- Unlock accessories, Sword of Ego, and Raid
+	- Clear 15-50
+- [Week 2](Week-2)
+	- 100% Super CRIT rate
+	- Unlock first Mythical Pet
+	- Unlock Sword of Ego 5
+	- Clear 25-50+
+
+### Phase 2 - Stairway to Heaven
+The game slows down a lot compared to the first two weeks. Phase 2 is all about unlocking Heaven equipment. This may take a few weeks.
+
+These are the tasks for Phase 2. Not necessarily in this order; you want to work on all of them at the same time.
+- Max upgrade Sword of Ego 5
+	- Prerequisite for unlocking Heaven equipment.
+	- After maxing Sword of Ego, roll `Upgrade Option ATK` for all of its slots.
+		- You will be keeping this Ego for the rest of the game, so spending dice to roll God grade options is worthwhile. Save your dice for this.
+- Get Upgrade:
+	- Bystander of Fate
+	- Celestial Guardian
+- Get your 9 equipped Mythical accessories all 6-stars, transcended, and their Owned Effects.
+	- It is most efficient to save your Mythical Accessory Choice Chests until the end.
+	- You get plenty of Mythical Accessory chests daily. Just open them and upgrade all your Mythical accessories as needed. This includes the other 15 Mythical Accessories that you are not equipped; their Owned Effects are useful.
+- Hyper CRIT Rate
+	- At this point, if you followed the guide up until this point, you should have 40% or 45% Hyper CRIT Rate.
+	- Get this as high as possible, ideally 100%, but you may not get there before completion of Phase 2.
+	- Sources for the remaining 60% Hyper CRIT Rate:
+		- Growth: 30% (at Lv400)
+		- Upgrade `Celestial Guardian`: 10%
+		- Insignia: 30% (starts at Lv31, ends at Lv50)
+
