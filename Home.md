@@ -24,7 +24,7 @@ The first two weeks of the game is a very busy time and will be the only weeks b
 	- Clear 25-50+
 
 ### Phase 2 - Stairway to Heaven
-The game slows down a lot compared to the first two weeks. Phase 2 is all about unlocking Heaven equipment. This may take a few weeks.
+The game slows down a lot compared to the first two weeks. Phase 2 is all about unlocking Heaven equipment. This may take a few weeks. Please remember that this is an idle game. Haste makes waste! If you cannot make progress or do something, simply wait until you can. This is not a race.
 
 These are the tasks for Phase 2. Not necessarily in this order; you want to work on all of them at the same time.
 - Max upgrade Sword of Ego 5
@@ -37,6 +37,9 @@ These are the tasks for Phase 2. Not necessarily in this order; you want to work
 - Get your 9 equipped Mythical accessories all 6-stars, transcended, and their Owned Effects.
 	- It is most efficient to save your Mythical Accessory Choice Chests until the end.
 	- You get plenty of Mythical Accessory chests daily. Just open them and upgrade all your Mythical accessories as needed. This includes the other 15 Mythical Accessories that you are not equipped; their Owned Effects are useful.
+- Get Pet:
+	- Desert Lizard
+	- Desert Dragon
 - Hyper CRIT Rate
 	- At this point, if you followed the guide up until this point, you should have 40% or 45% Hyper CRIT Rate.
 	- Get this as high as possible, ideally 100%, but you may not get there before completion of Phase 2.
@@ -44,4 +47,3 @@ These are the tasks for Phase 2. Not necessarily in this order; you want to work
 		- Growth: 30% (at Lv400)
 		- Upgrade `Celestial Guardian`: 10%
 		- Insignia: 30% (starts at Lv31, ends at Lv50)
-
