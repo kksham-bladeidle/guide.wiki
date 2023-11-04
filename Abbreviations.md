@@ -9,6 +9,7 @@
 - hopt = Hyper Option Attack
 - opt = Option Attack
 - pen = Penetration
+- psm = Power Save Mode
 - scrit = Super Critical
 - se = Special Effects (in the context of Figure)
 - sego = Sword of Ego
