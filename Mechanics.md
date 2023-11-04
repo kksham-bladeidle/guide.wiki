@@ -17,3 +17,32 @@ ACU affects your chance to hit an enemy. If you have less than the recommended a
 In both cases, it is possible to clear content with less PEN/ACU than the recommended values. In the early game, being behind PEN is fine if you can double your damage to offset the damage cut.
 
 For **online** farming, being behind ACU is worse than PEN. If you have enough damage to offset the PEN penalty, being behind on PEN is okay. However, being behind on ACU will mess up your clear time and skill rotations, making farming inefficient.
+
+## Active Skills
+You can equip up to 5 skills at any given time. There are rules that determine the order in which skills are activated.
+
+The main governing rule is:
+- The skill with the highest use range is executed before skills with lower use range. See table below.
+	- If multiple skills have the same range, they are executed from left to right.
+
+If you use Summon Tornado, the rules are:
+1. Any skills to the right of Summon Tornado will cast, following the main governing rule.
+2. Summon Tornado will cast.
+3. Any skills to the left of Summon Tornado will cast, following the main governing rule.
+
+This is a chart of all skills and their use range.
+
+| Skill               | Use Range |
+| ------------------- | --------- |
+| Summon Lightning    | 3.5       |
+| Chain Dash          | 50        |
+| Crescent Moon Slash | 7         |
+| Charge Boom         | 50        |
+| Blasting Wheel      | 7         |
+| Reckless Blast      | 8         |
+| Gravity Hole        | 6         |
+| Summon Tornado      | -         |
+| Space Field         | 5         |
+| Phantom Blade       | 5         |
+| Rain of Sword       | 7         |
+| Piercing Blade      | 9         |
