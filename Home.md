@@ -7,6 +7,9 @@ This guide is paced for 100% free-to-play, which includes no Ad Skip Package, an
 - [[Abbreviations]]
 
 ## Guide
+### Table of Contents
+- [Phase 1 - Getting Started](#phase-1---getting-started)
+- [Phase 2 - Stairway to Heaven](#phase-2---stairway-to-heaven)
 
 ### Phase 1 - Getting Started
 The first two weeks of the game is a very busy time and will be the only weeks broken up into individual days in this guide. 
@@ -24,11 +27,11 @@ The first two weeks of the game is a very busy time and will be the only weeks b
 	- Clear 25-50+
 
 ### Phase 2 - Stairway to Heaven
-The staircase is a long one. This may take a few weeks. Please remember that this is an idle game. Haste makes waste! If you cannot make progress or do something, simply wait until you can. This is not a race.
+Climbing this staircase will take approximately 1-2 weeks. Please remember that this is an idle game. Haste makes waste! If you cannot make progress or do something, simply wait until you can. This is not a race.
 
 Phase 2 is all about unlocking Heaven equipment.
 
-These are the tasks for Phase 2. Not necessarily in this order; you want to work on all of them at the same time.
+These are the main tasks for Phase 2. Not necessarily in the order listed; work on all of them at the same time.
 - Max upgrade Sword of Ego 5
 	- Prerequisite for unlocking Heaven equipment.
 	- After maxing Sword of Ego 5, roll `Upgrade Option ATK` for all of its slots.
@@ -36,17 +39,20 @@ These are the tasks for Phase 2. Not necessarily in this order; you want to work
 - Get Upgrade:
 	- Bystander of Fate
 	- Celestial Guardian
+- Get Pet:
+	- Desert Lizard
+	- Desert Dragon
+	- Desert Troll
+- Buy Costume:
+	- Black Tiger
+
+Work on these tasks in tandem with the main tasks for Phase 2. You may not finish these in Phase 2 and that is okay. You can move on to Phase 3 once all Phase 2 main tasks are complete.
 - Get your 9 equipped Mythical accessories all 6-stars, transcended, and their Owned Effects.
 	- It is most efficient to save your Mythical Accessory Choice Chests until the end.
 	- You get plenty of Mythical Accessory chests daily. Just open them and upgrade all your Mythical accessories as needed. This includes the other 15 Mythical Accessories that are not equipped; their Owned Effects are useful.
 	- For option rolls, go with `Upgrade Option ATK`.
-- Get Pet:
-	- Desert Lizard
-	- Desert Dragon
 - 100% Hyper CRIT Rate
 	- If you followed the guide up until this point, you should have 40-45% Hyper CRIT Rate.
-	- You may not get to 100% before Phase 2 completion and that is fine. Get it as high as you can.
-	- If you have completed everything else in Phase 2 except this one, you can move on to Phase 3.
 	- Sources for the remaining 60% Hyper CRIT Rate:
 		- Growth: 30% (at Lv400)
 		- Upgrade `Celestial Guardian`: 10%
