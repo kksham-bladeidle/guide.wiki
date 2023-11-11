@@ -403,8 +403,10 @@ Highly recommended to have at least 90 minutes of time, ideally 120 minutes, tha
     - Your crit rates are not at 100%, so if you get really bad RNG, you may need more than 1 attempt.
 - Inventory > Equipment > Skin I
     - Select `Hero of Legend`.
-    - Click `Change Option`, then `Auto Change` in the bottom left. Check `PEN`, `ACU`, `Upgrade Option ATK`, and `Increase EXP`. Check the `Auto Change of all Option Slots` and click the orange `Auto Change` button.
-    - You should be able to get all 5 slots. If you're down to 100K, simply `Stop` it and uncheck all 4 of the options and try to get all slots filled.
+    - Click `Change Option`, then `Auto Change` in the bottom left. Check `Upgrade Option ATK`. Check the `Auto Change of all Option Slots` and click the orange `Auto Change` button.
+	    - Stop the auto-changer after you get 2 or 3 of the slots to be `Upgrade Option ATK`. Judge whether to go for a third roll based on how much dice you have left. Stay above 150K dice.
+    - Click `Auto Change` and check `PEN` and `ACU` alongside `Upgrade Option ATK`. Then roll it again.
+	    - You should be able to get all 5 slots. If you're down to 100K, simply `Stop` it and uncheck all 3 of the options and try to get all slots filled.
 - Dungeon  (Round 3)
     - Treasure Dungeon
         - Clear 26 Fl.
