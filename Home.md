@@ -10,6 +10,7 @@ This guide is paced for 100% free-to-play, which includes no Ad Skip Package, an
 ### Table of Contents
 - [Phase 1 - Getting Started](#phase-1---getting-started)
 - [Phase 2 - Stairway to Heaven](#phase-2---stairway-to-heaven)
+- [Phase 3 - Strolling Through the Heavens](#phase-3---strolling-through-the-heavens)
 
 ### Phase 1 - Getting Started
 The first two weeks of the game is a very busy time and will be the only weeks broken up into individual days in this guide. 
@@ -61,3 +62,34 @@ Work on these tasks in tandem with the main tasks for Phase 2. You may not finis
 		- Growth: 30% (at Lv400)
 		- Upgrade `Celestial Guardian`: 10%
 		- Insignia: 30% (starts at Lv31, ends at Lv50)
+
+### Phase 3 - Strolling Through the Heavens
+You have arrived! This place is vast and it will be your first test of patience. Your stroll will take approximately 6-7 weeks.
+
+The goal is to get 4 pieces of Heaven Grade 1 equipment. Save your Doppelganger choice crates and use them near the end when you can unlock all three H1 armors. Do not use them on the weapon because there is only one type of weapon and getting it is very easy.
+
+These are the main tasks for Phase 3. Recommended to do the following tasks in the order listed.
+- Max upgrade Armor of Ego 1
+- Unlock H1 weapon
+	- Upgrade it to Lv50. Do not go further.
+- Max upgrade Armor of Ego 2
+	- Use your H1 weapon to expedite this.
+- Unlock H1 Gloves, Armor, Helmet
+	- If you saved your Doppelganger crates since Day 3 of playing the game, they will help you here. Summoning a specific armor piece can be difficult due to RNG.
+	- Upgrade it to Lv50. Do not go further.
+- Max upgrade Armor of Ego 3, Armor of Ego 4, and Armor of Ego 5.
+	- Use your H1 gloves, armor, and helmet to expedite this.
+	- Do not feed more than one H1 into each Armor of Ego, because the excess EXP will be wasted.
+
+These are additional tasks for Phase 3. Complete them in tandem while working on the main tasks.
+- 100% Hyper CRIT Rate
+- Max upgrade Mythical accessories
+	- After your Mythical accessories are maxed upgraded, there is no immediate rush to get God accessories. Those will take time.
+	- Upgrade your Rare, Epic, and Legendary accessories to max before merging them.
+	- Save up your God Accessory Choice Chests until you have enough to get 3-stars on your God accessories all at once.
+		- 1-star requires 2 copies; 2-star requires 4 copies; 3-star requires 6 copies.
+		- Ring: `Angel Ring`, `Erised Ring`, `Paladin Ring`
+		- Earring: `Elifea Earring`, `Pentadium Earring`, `Amber Owl Earring`
+		- Hairpin: `Dragon Pin`, `Peridot Pin`, `Gold Maharaja Pin`
+- Buy Costume:
+	- Chef
