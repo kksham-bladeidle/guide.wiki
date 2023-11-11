@@ -36,6 +36,8 @@ These are the main tasks for Phase 2. Not necessarily in the order listed; work 
 	- Prerequisite for unlocking Heaven equipment.
 	- After maxing Sword of Ego 5, roll `Upgrade Option ATK` for all of its slots.
 		- Sword of Ego will be with you for the rest of the game, so spending dice to roll God grade options is worthwhile. Save your dice for this.
+		- You can change to Mythical grade rolls when low on dice.
+		- Not required to get all your slots done now. You can come back to it later when you have more dice.
 - Get Upgrade:
 	- Bystander of Fate
 	- Celestial Guardian
@@ -45,6 +47,8 @@ These are the main tasks for Phase 2. Not necessarily in the order listed; work 
 	- Desert Troll
 - Buy Costume:
 	- Black Tiger
+- Stage Breakthrough:
+	- 35-50+
 
 Work on these tasks in tandem with the main tasks for Phase 2. You may not finish these in Phase 2 and that is okay. You can move on to Phase 3 once all Phase 2 main tasks are complete.
 - Get your 9 equipped Mythical accessories all 6-stars, transcended, and their Owned Effects.
