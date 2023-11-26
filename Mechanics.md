@@ -18,6 +18,23 @@ In both cases, it is possible to clear content with less PEN/ACU than the recomm
 
 For **online** farming, being behind ACU is worse than PEN. If you have enough damage to offset the PEN penalty, being behind on PEN is okay. However, being behind on ACU will mess up your clear time and skill rotations, making farming inefficient.
 
+## Critical Rates & Critical Damage
+There are three types of Criticals - Critical, Super Critical, and Hyper Critical.
+
+The calculation to determine each critical rate is as follows:
+- $Critical\ Rate = CRIT\ RATE$
+- $Super\ Critical\ Rate = Critical\ Rate * Super\ CRIT\ RATE$
+- $Hyper\ Critical\ Rate = Super\ Critical\ Rate * Hyper\ CRIT\ RATE$
+
+In plain words, each subsequent Critical Rate type depends on the previous. Picture it like this - you have three dice rolls. Upon a successful $Critical\ Rate$ die roll, a second die rolls for $Super\ Critical\ Rate$, and upon a successful $Super\ Critical\ Rate$, a third die rolls for $Hyper\ Critical\ Rate$. You want to get all three Criticals to $100\%$ to guarantee $Hyper\ Critical$.
+
+The calculation for critical damage is as follows:
+- $Critical\ Damage = Final\ DMG * CRIT\ DMG$
+- $Super\ Critical\ Damage = Critical\ Damage * Super\ CRIT\ DMG$
+- $Hyper\ Critical\ Damage = Super\ Critical\ Damage * Hyper\ CRIT\ DMG$
+
+Critical damage multipliers stack on top of one another.
+
 ## Active Skills
 You can equip up to 5 skills at any given time. There are rules that determine the order in which skills are activated.
 
