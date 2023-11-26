@@ -39,7 +39,7 @@ Critical damage multipliers stack on top of one another.
 You can equip up to 5 skills at any given time. There are rules that determine the order in which skills are activated.
 
 The main governing rule is:
-- The skill with the highest use range is executed before skills with lower use range. See table below.
+- The skill with the higher use range is executed before skills with lower use range. See table below.
 	- If multiple skills have the same range, they are executed from left to right.
 
 If you use Summon Tornado, the rules are:
