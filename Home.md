@@ -5,6 +5,7 @@ This guide is paced for 100% free-to-play, which includes no Ad Skip Package, an
 - [[Terminology]]
 - [[Mechanics]]
 - [[Abbreviations]]
+- [Sources for EXP % / Gold % / Drop % / Sweep %](https://docs.google.com/spreadsheets/d/e/2PACX-1vQt86NjADlk-mSaj4Cj3Z-Zgsy_ldNzCRzike0x74BAMQr98iNM6uW0lKvrxj5r1cJYI-o6joh2_3Ih/pubhtml)
 
 ## Guide
 ### Table of Contents
