@@ -84,12 +84,8 @@ These are the main tasks for Phase 3. Recommended to do the following tasks in t
 These are additional tasks for Phase 3. Complete them in tandem while working on the main tasks.
 - 100% Hyper CRIT Rate
 - Max upgrade Mythical accessories
-	- After your Mythical accessories are maxed upgraded, there is no immediate rush to get God accessories. Those will take time.
-	- Upgrade your Rare, Epic, and Legendary accessories to max before merging them.
-	- Save up your God Accessory Choice Chests until you have enough to get 3-stars on your God accessories all at once.
-		- 1-star requires 2 copies; 2-star requires 4 copies; 3-star requires 6 copies.
-		- Ring: `Angel Ring`, `Erised Ring`, `Paladin Ring`
-		- Earring: `Elifea Earring`, `Pentadium Earring`, `Amber Owl Earring`
-		- Hairpin: `Dragon Pin`, `Peridot Pin`, `Gold Maharaja Pin`
+	- After your Mythical accessories are maxed upgraded, do not rush to get God accessories. Maxed Gods are only 3 times stronger than maxed Mythicals.
+		- For now, hold on to your God accessories. Do not upgrade or merge them.
+	- Take this time to upgrade your Rare, Epic, and Legendary accessories to max before merging them.
 - Buy Costume:
 	- Chef
