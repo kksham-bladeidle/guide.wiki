@@ -114,6 +114,7 @@ Please keep the following tasks in mind going forward. This guide will not infor
 	- Auto Match it. This will take a while.
 	- Claim more Raid tickets from Special Missions as you play through your Raid missions.
 	- You can refer back to Week 1, Day 7 for Special Effect priority.
+	- Special Mention: For `Master Figures`, if you get a Mythical-, God-, or Heaven-tier, with three or four option slots, keep it and use it. Rolling PEN and/or ACU on these Figures can help speed up the process going forward.
 - Get Upgrade:
 	- Goddess of Justice
 	- Get Owned Effect. Go with `Option ATK` and `ACU` and/or `PEN`.
