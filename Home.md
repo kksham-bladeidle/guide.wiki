@@ -90,3 +90,4 @@ These are additional tasks for Phase 3. Complete them in tandem while working on
 	- Take this time to upgrade your Rare, Epic, and Legendary accessories to max before merging them.
 - Buy Costume:
 	- Chef
+	- Note: the remaining Costumes - Santa Man and Chunhyang - have the same priority. Buy them as you get enough Free Coins.
