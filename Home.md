@@ -75,6 +75,8 @@ These are the main tasks for Phase 3. Recommended to do the following tasks in t
 	- Upgrade it to Lv50. Do not go further.
 - Max upgrade Armor of Ego 2
 	- Use your H1 weapon to expedite this.
+- Unlock Armor of Ego 3
+	- Do not feed more than 360 EXP to it.
 - Unlock H1 Gloves, Armor, Helmet
 	- If you saved your Doppelganger crates since Day 3 of playing the game, they will help you here. Summoning a specific armor piece can be difficult due to RNG.
 	- Upgrade it to Lv50. Do not go further.
