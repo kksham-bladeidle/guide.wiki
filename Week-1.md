@@ -634,6 +634,10 @@ Highly recommended to have at least 90 minutes of time, ideally 120 minutes, tha
         - Ring: `Oread Ring`, `Mammon Ring`, `Thanatos Ring`
         - Earring: `Blood Ruby Earring`, `Cat's Eye Earring`, `Slime Earring`
         - Hairpin: `Persephone Pin`, `Emerald Pin`, `Athena Hairpin`
+        - If you are not using English language in-game, here's a numbered system, left-to-right, top-to-bottom:
+	        - Ring: 4, 7, 8
+	        - Earring: 4, 5, 8
+	        - Hairpin: 4, 6, 8
     - For the 9 accessories mentioned above, if necessary, use some of your Mythical Accessory Choice Crates to upgrade them to minimum 1-star. If they are 1-star or higher, do not use your Mythical Accessory Choice Crates on them.
     - Likewise, for the 9 accessories mentioned above, Transcend them to 1-star. Use Enchant tickets as needed.
 - Pet
