@@ -65,7 +65,7 @@ Work on these tasks in tandem with the main tasks for Phase 2. You may not finis
 		- Insignia: 30% (starts at Lv31, ends at Lv50)
 
 ### Phase 3 - Strolling Through the Heavens
-You have arrived! This place is vast and it will be your first test of patience. Your stroll will take approximately 6-7 weeks.
+You have arrived! This place is vast and it will be your first test of patience. Your stroll will take approximately 8-9 weeks, depending on summon RNG.
 
 The goal is to get 4 pieces of Heaven Grade 1 equipment. Save your Doppelganger choice crates and use them near the end when you can unlock all three H1 armors. Do not use them on the weapon because there is only one type of weapon and getting it is very easy.
 
@@ -76,20 +76,73 @@ These are the main tasks for Phase 3. Recommended to do the following tasks in t
 - Max upgrade Armor of Ego 2
 	- Use your H1 weapon to expedite this.
 - Unlock Armor of Ego 3
-	- Do not feed more than 360 EXP to it.
+	- Try not feed more than 340 EXP to it. One H1 equip is worth 2160 EXP.
 - Unlock H1 Gloves, Armor, Helmet
 	- If you saved your Doppelganger crates since Day 3 of playing the game, they will help you here. Summoning a specific armor piece can be difficult due to RNG.
 	- Upgrade it to Lv50. Do not go further.
 - Max upgrade Armor of Ego 3, Armor of Ego 4, and Armor of Ego 5.
 	- Use your H1 gloves, armor, and helmet to expedite this.
 	- Do not feed more than one H1 into each Armor of Ego, because the excess EXP will be wasted.
+	- Reminder: Summon weapons for Ego EXP.
 
 These are additional tasks for Phase 3. Complete them in tandem while working on the main tasks.
 - 100% Hyper CRIT Rate
 - Max upgrade Mythical accessories
 	- After your Mythical accessories are maxed upgraded, do not rush to get God accessories. Maxed Gods are only 3 times stronger than maxed Mythicals.
 		- For now, hold on to your God accessories. Do not upgrade or merge them.
-	- Take this time to upgrade your Rare, Epic, and Legendary accessories to max before merging them.
+		- Take this time to upgrade your Rare, Epic, and Legendary accessories to max before merging them.
+- Get Upgrade:
+	- Black Blood Priest
+	- The First Creator
+	- Proclaimer of the Apocalypse
+- Get Pet:
+	- Snowy Mountain Wizard
+	- Snowy Mountain Goblin
+	- Snowy Mountain Worm Dragon
+	- Baby Undine
+- Stage Breakthrough:
+	- 57-50+
 - Buy Costume:
 	- Chef
-	- Note: the remaining Costumes - Santa Man and Chunhyang - have the same priority. Buy them as you get enough Free Coins.
+	- Santa Man
+	- Chunhyang
+
+### Phase 4 - Fast Progress (WIP)
+*Note: This section is work-in-progress. The following is a draft; however, you may follow it. Timeline and additional tasks will be added later.*
+
+That powerup took a long, long time. Now we will reap the benefits and make some fast progress!
+
+These are the main tasks for Phase 4. Not necessarily in the order listed; work on all of them as you can.
+- Get Mythical Talisman, max upgrades:
+	- This will cost you ~15 million diamonds.
+	- You can upgrade all Talisman to max, leading up to Mythical.
+	- Do **not** Transcend any Talismans below Legendary tier.
+	- Do **not** Transcend any Talismans you don't use.
+	- Once you get all Legendary Talisman unlocked:
+		- Click on the `Special Party Effect` located to the right of the 3 Talisman slots.
+		- Select `Balance I`, `Rebirth I`, and `Defend 1`.
+		- You may Transcend Legendary Talismans if you want/need.
+	- For Mythical Talismans, you want the following sets:
+		- `Dominate I`, `Immortal I`, and  `Grace I`.
+		- You can swap from Legendary to Mythical Talismans when your Mythical Talismans for the above sets are 2-stars, Transcended, or higher.
+		- Transcend all Mythical Talismans in those 3 sets.
+- Get Heaven accessories:
+	- The sets are the same as your Mythical ones, using a numbered system - left-to-right, top-to-bottom:
+		- Ring: 4 or 5, 7, `8`
+			- Ring 4 gives ACU
+			- Ring 5 does not give ACU, but gives higher PEN, Accessory ATK%, and Super Accessory DEF%
+		- Earring: `4`, `5`, `8`
+		- Hairpin: `4`, 6, `8`
+		- The `marked` accessories are considered the 6 core Heaven accessories. Focus your Heaven Accessory Choice Crate selections to those 6. Upgrade them **evenly**! Do not dump all of your Heaven choice crates to one accessory and neglect the others. 
+	- Do not upgrade your God accessories. Merge them to Heaven. You may swap to Heaven accessories when you unlock them.
+	- **NEVER** merge Heaven accessories! You won't use some of the Heaven accessories, but they will be needed later, and in very high amounts.
+		- Even if a Heaven accessory is maxed upgraded, do not merge it.
+- Get Upgrade:
+	- Azure Prophet
+	- Chronicler of World
+- Get Pet:
+	- Baby Ifrit
+	- Baby Lich
+	- Baby Jörmungandr
+- Stage Breakthrough:
+	- 69-50+
