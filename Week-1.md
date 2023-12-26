@@ -42,7 +42,7 @@ Highly recommended to have at least 90 minutes of time, ideally 120 minutes, tha
     - You should get up to `Hero of Advancement` by today.
     - As you get each skin, you want to unlock the Owned Effect. Go to Inventory > Equipment > Skin I:
         - Click on the new skin and click on `Change Option`, then `Auto Change` in the bottom left. Check the `Auto Change of all Option Slots` and click the orange `Auto Change` button.
-        - If you get back RNG and lack the dice to complete this process, come back to it later.
+        - If you get bad RNG and lack the dice to complete this process, come back to it later.
 - Shop > Ad to get daily stuff
     - If you don't have the Ads Package, you will need to watch ads. For the first week, this guide will assume that you get everything in this shop daily, so the results are consistent.
 - Try to complete your `Day 1` tasks in `Guide Quest`. You should be able to do everything except `Reach Lv. 200` and `It's the Day 2!` tasks in a little over your first hour of play if you followed the guide up to this point.
