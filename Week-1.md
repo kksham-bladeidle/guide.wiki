@@ -9,6 +9,7 @@ Highly recommended to have at least 90 minutes of time, ideally 120 minutes, tha
     - `GRANDOPEN`
     - `GLOBALOPEN`
     - Note: there are a few more coupons, but you won't have the necessary level to claim them today. Don't worry, they will be mentioned later.
+    - Note 2: for iOS users, use the in-game chat and type `/coupon GRANDOPEN`, `/coupon GLOBALOPEN`.
 - Collect daily rewards from:
     - Menu
     - Special Attendance
