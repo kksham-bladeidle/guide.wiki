@@ -425,7 +425,7 @@ Highly recommended to have at least 90 minutes of time, ideally 120 minutes, tha
 - Clear 13-24 before proceeding any further.
 - Summon > Accessories
     - At this point, collect your rewards. You should have over 1 million diamonds if you did not overspend.
-    - Use all of your diamonds on Accessory summons.
+    - Use all of your diamonds on Accessory summons, but stop at summon Lv15.
     - Claim your summon rewards.
 - Inventory > Accessory
     - Upgrade all your Magic-tier accessories to max 6-stars in `Ring`, `Earring`, and `Hairpin`. Do not Transcend them.
