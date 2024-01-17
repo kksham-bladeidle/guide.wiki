@@ -70,6 +70,8 @@ You have arrived! This place is vast and it will be your first test of patience.
 The goal is to get 4 pieces of Heaven Grade 1 equipment. Save your Doppelganger choice crates and use them near the end when you can unlock all three H1 armors. Do not use them on the weapon because there is only one type of weapon and getting it is very easy.
 
 These are the main tasks for Phase 3. Recommended to do the following tasks in the order listed.
+- Unlock H2 weapon
+	- Upgrade it to Lv50. Do not go further.
 - Max upgrade Armor of Ego 1
 - Unlock H1 weapon
 	- Upgrade it to Lv50. Do not go further.
