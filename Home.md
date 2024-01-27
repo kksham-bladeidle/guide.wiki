@@ -69,6 +69,8 @@ You have arrived! This place is vast and it will be your first test of patience.
 
 The goal is to get 4 pieces of Heaven Grade 1 equipment. Save your Doppelganger choice crates and use them near the end when you can unlock all three H1 armors. Do not use them on the weapon because there is only one type of weapon and getting it is very easy.
 
+**Note:** As of the time of writing, Dimensional Rift (DR) had not been released. The DR buff is strong and well worth getting it leveled up. This is not a DR or dungeons guide, but a few tips when starting out: Focus on using the strongest Parts you have, but until you get Legendary- or Mythical-Parts, it is not worth upgrading them. Dismantle any parts you don't need and focus on leveling up Parts Sweep, Crit Rate, and Crit DMG. Once you get Parts Sweep and Crit Rate to around Lv30, level up all other stats to 10.
+
 These are the main tasks for Phase 3. Recommended to do the following tasks in the order listed.
 - Max upgrade Armor of Ego 1
 - Unlock H1 weapon
@@ -107,10 +109,8 @@ These are additional tasks for Phase 3. Complete them in tandem while working on
 	- Santa Man
 	- Chunhyang
 
-### Phase 4 - Fast Progress (WIP)
-*Note: This section is work-in-progress. The following is a draft; however, you may follow it. Timeline and additional tasks will be added later.*
-
-That powerup took a long, long time. Now we will reap the benefits and make some fast progress!
+### Phase 4 - So Much Diamond Sinks
+That powerup took a long, long time. But this is an idle game so another grind is incoming. This Phase, like the last one, will cost a lot of diamonds. On the bright side, it'll only take about 4-5 week's time.
 
 These are the main tasks for Phase 4. Not necessarily in the order listed; work on all of them as you can.
 - Get Mythical Talisman, max upgrades:
@@ -137,12 +137,25 @@ These are the main tasks for Phase 4. Not necessarily in the order listed; work 
 	- Do not upgrade your God accessories. Merge them to Heaven. You may swap to Heaven accessories when you unlock them.
 	- **NEVER** merge Heaven accessories! You won't use some of the Heaven accessories, but they will be needed later, and in very high amounts.
 		- Even if a Heaven accessory is maxed upgraded, do not merge it.
+- Get Lv250 H1 Sword
+	- Do this after you are done with Mythical Talismans.
 - Get Upgrade:
 	- Azure Prophet
 	- Chronicler of World
+	- Eternal Red Flame
 - Get Pet:
 	- Baby Ifrit
 	- Baby Lich
 	- Baby Jörmungandr
+	- Baby Vampire
 - Stage Breakthrough:
-	- 69-50+
+	- 71-50+
+
+### Phase 5 - Soul Ego OP
+*This section is work-in-progress.*
+
+The next milestones are all, mostly, carried by Soul Ego. The main tasks for Phase 5 will be broken up into sub-phases for this section.
+
+#### Preparation for Soul Ego
+- Get the 6 core Heaven accessories to 1-star Transcended. If you have, then work on getting all 9 Heaven accessories mentioned in Phase 4 to 1-star Transcended.
+- Transcend your accessories from Magic to Mythical to increase your accessory Transcend bonus. If you have been upgrading your accessories diligently after finishing Mythical accessories, you should be ready to go. If you had merged them into God accessories, this will be a hard one and your pacing may be very behind this guide's.
