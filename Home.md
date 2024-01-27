@@ -72,6 +72,8 @@ The goal is to get 4 pieces of Heaven Grade 1 equipment. Save your Doppelganger 
 **Note:** As of the time of writing, Dimensional Rift (DR) had not been released. The DR buff is strong and well worth getting it leveled up. This is not a DR or dungeons guide, but a few tips when starting out: Focus on using the strongest Parts you have, but until you get Legendary- or Mythical-Parts, it is not worth upgrading them. Dismantle any parts you don't need and focus on leveling up Parts Sweep, Crit Rate, and Crit DMG. Once you get Parts Sweep and Crit Rate to around Lv30, level up all other stats to 10.
 
 These are the main tasks for Phase 3. Recommended to do the following tasks in the order listed.
+- Unlock H2 weapon
+	- Upgrade it to Lv50. Do not go further.
 - Max upgrade Armor of Ego 1
 - Unlock H1 weapon
 	- Upgrade it to Lv50. Do not go further.
