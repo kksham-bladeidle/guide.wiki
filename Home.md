@@ -160,5 +160,5 @@ The next milestones are all, mostly, carried by Soul Ego. The main tasks for Pha
 
 #### Preparation for Soul Ego
 - Get the 6 core Heaven accessories to 1-star Transcended. If you have, then work on getting all 9 Heaven accessories mentioned in Phase 4 to 1-star Transcended.
-  - As you have Heaven choice chests available, all 9 Heaven accessories that you equip evenly upward to 6-star Transcend. This will take a while; most likely, you will get around 4-star or 5-star Transcend by the time you finish this Phase.
+  - As you have Heaven choice chests available, upgrade all 9 Heaven accessories that you equip evenly upward to 6-star Transcend. This will take a while; most likely, you will get around 4-star or 5-star Transcend by the time you finish this Phase.
 - Transcend your accessories from Magic to Mythical to increase your accessory Transcend bonus. If you have been upgrading your accessories diligently after finishing Mythical accessories, you should be ready to go. If you had merged them into God accessories, this will be a hard one and your pacing may be very behind this guide's.
