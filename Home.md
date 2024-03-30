@@ -69,7 +69,7 @@ You have arrived! This place is vast and it will be your first test of patience.
 
 The goal is to get 4 pieces of Heaven Grade 1 equipment. Save your Doppelganger choice crates and use them near the end when you can unlock all three H1 armors. Do not use them on the weapon because there is only one type of weapon and getting it is very easy.
 
-**Note:** As of the time of writing, Dimensional Rift (DR) had not been released. The DR buff is strong and well worth getting it leveled up. This is not a DR or dungeons guide, but a few tips when starting out: Focus on using the strongest Parts you have, but until you get Legendary- or Mythical-Parts, it is not worth upgrading them. Dismantle any parts you don't need and focus on leveling up Parts Sweep, Crit Rate, and Crit DMG. Once you get Parts Sweep and Crit Rate to around Lv30, level up all other stats to 10.
+**Note:** As of the time of writing, Dimensional Rift (DR) had not been released. The DR buff is very strong and well worth leveling it up. This is not a DR or dungeons guide, but a tip when starting out: Focus on using the strongest Parts you have, but until you get Legendary- or Mythical-Parts, it is not worth upgrading them. Upgrade your Rift ATK% and Rift DEF% in Dimensional Device.
 
 These are the main tasks for Phase 3. Recommended to do the following tasks in the order listed.
 - Unlock H2 weapon
