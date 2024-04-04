@@ -154,22 +154,22 @@ These are the main tasks for Phase 4. Not necessarily in the order listed; work 
 	- 71-50+
 
 ### Phase 5 - Soul Ego OP
-*This section is work-in-progress.*
-
-The next milestones are all, mostly, carried by Soul Ego. The main tasks for Phase 5 will be broken up into sub-phases for this section.
+The next milestones are all, mostly, carried by Soul Ego. This is not a long road, but it will take approximately 6-7 weeks.
 
 #### Preparation for Soul Ego
 - Get the 6 core Heaven accessories to 1-star Transcended. If you have, then work on getting all 9 Heaven accessories mentioned in Phase 4 to 1-star Transcended.
-	- As you have Heaven choice chests available, upgrade all 9 Heaven accessories that you equip evenly upward to 6-star Transcend. This will take a while; most likely, you will get around 4-star or 5-star Transcend by the time you finish this Phase.
+	- As you have Heaven choice chests available, upgrade all 9 Heaven accessories that you equip evenly upward to 6-star Transcend. This will take a while; most likely, you will get around 3-star to 4-star Transcend by the time you finish this Phase.
 - Transcend your accessories from Magic to Mythical to increase your accessory Transcend bonus. If you have been upgrading your accessories diligently after finishing Mythical accessories, you should be ready to go. If you had merged them into God accessories, this will be a hard one and your pacing may be very behind this guide's.
 
-These are the main tasks for Phase 5. Not necessarily in the order listed; work on all of them as you can.
+#### Main Tasks
+Not necessarily in the order listed; work on all of them as you can.
 - Get Soul Ego 1, 2, 3, 4, and 5. Max upgrade them as you get them. Save your diamonds so you can upgrade them quickly!
-- Get Upgrade:
+- Get Upgrade (continue using `Upgrade Option ATK` for all Upgrade option slots)
 	- Piercing Eyes
 	- Hidden Identity
 	- Impenetrable Wind
 	- Returned Warrior [Gold]
+        - Returned Warrior [Platinum]
 - Get Pet:
 	- Sword Surfer Dullahan
 	- Flying Shield Dullahan
@@ -177,3 +177,17 @@ These are the main tasks for Phase 5. Not necessarily in the order listed; work 
 	- 12 Zodiac Beasts: Hare
 	- 12 Zodiac Beasts: Dragon
 	- 12 Zodiac Beasts: Snake
+- Stage Breakthrough
+	- 95-50+
+
+For Pets, work on getting your God Pets to 6-star and unlocking their owned effects. For Heaven Pets, get them to 3-star minimum, which is enough to get through the objectives for this Phase. You can level them up higher if you choose. My pet setup at this point:
+- Sword Surfer Dullahan
+- Bow Rider Dullahan
+- 12 Zodiac Beasts: Hare
+- 12 Zodiac Beasts: Dragon
+- 12 Zodiac Beasts: Snake
+
+For Emblem, you can start using them up now. Make sure your Title and Attributes for Emblem are done before you start sweeping. You don't need a lot and you can still save. For reference, I did not go further than Mythical Emblem. You can clear this Phase a bit sooner by getting higher Emblems. Dimensional Rift buffs are very strong and if you can get your Dimensional Stone to high levels, you can breeze through this Phase faster as well.
+
+# The End?
+This will be the end of this guide. Everything after this point will be a lot of waiting on time-gated resources. The [Community Discord](http://discord.gg/BladeIdle) has a [95-50+ Walkthrough](https://discord.com/channels/945831217415221319/1159999962197794826) guide that will carry you going forward. I will not reiterate all the information available there, so please join the server and pick up your progress there. If you have questions and comments, feel free to ask. There are a lot of knowledgeable and helpful people there to help you out.
