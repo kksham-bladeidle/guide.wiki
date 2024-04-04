@@ -169,7 +169,7 @@ Not necessarily in the order listed; work on all of them as you can.
 	- Hidden Identity
 	- Impenetrable Wind
 	- Returned Warrior [Gold]
-        - Returned Warrior [Platinum]
+	- Returned Warrior [Platinum]
 - Get Pet:
 	- Sword Surfer Dullahan
 	- Flying Shield Dullahan
