@@ -12,6 +12,8 @@ This guide is paced for 100% free-to-play, which includes no Ad Skip Package, an
 - [Phase 1 - Getting Started](#phase-1---getting-started)
 - [Phase 2 - Stairway to Heaven](#phase-2---stairway-to-heaven)
 - [Phase 3 - Strolling Through the Heavens](#phase-3---strolling-through-the-heavens)
+- [Phase 4 - So Much Diamond Sinks](#phase-4---so-much-diamond-sinks)
+- [Phase 5 - Soul Ego OP](#phase-5---soul-ego-op)
 
 ### Phase 1 - Getting Started
 The first two weeks of the game is a very busy time and will be the only weeks broken up into individual days in this guide. 
