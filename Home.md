@@ -189,5 +189,7 @@ For Pets, work on getting your God Pets to 6-star and unlocking their owned effe
 
 For Emblem, you can start using them up now. Make sure your Title and Attributes for Emblem are done before you start sweeping. You don't need a lot and you can still save. For reference, I did not go further than Mythical Emblem. You can clear this Phase a bit sooner by getting higher Emblems. Dimensional Rift buffs are very strong and if you can get your Dimensional Stone to high levels, you can breeze through this Phase faster as well.
 
+[Stats Screenshots](https://lensdump.com/a/ltjex/?sort=date_asc&page=1)
+
 # The End?
 This will be the end of this guide. Everything after this point will be a lot of waiting on time-gated resources. The [Community Discord](http://discord.gg/BladeIdle) has a [95-50+ Walkthrough](https://discord.com/channels/945831217415221319/1159999962197794826) guide that will carry you going forward. I will not reiterate all the information available there, so please join the server and pick up your progress there. If you have questions and comments, feel free to ask. There are a lot of knowledgeable and helpful people there to help you out.
