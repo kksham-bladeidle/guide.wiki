@@ -38,6 +38,8 @@ Please keep the following tasks in mind going forward. This guide will not infor
     - Hyper CRIT RATE: Lv100 when you unlock it.
     - Hyper CRIT DMG: Lv100 when you unlock it.
 - For Insignia, level it up as get the resources.
+- The guide will not provide Pet setups going forward. Please use what you need.
+    - If you need more ACU, stack pets that give the most ACU.
 - If offline farming:
     - Remember to reset your Level Up skills to farm skills when you log off for the day.
     - Buy the EXP and Gold chests from Guild Shop when you can.
