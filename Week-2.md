@@ -47,8 +47,9 @@ Please keep the following tasks in mind going forward. This guide will not infor
 ## Day 8
 - Max the Level Up skill `Upgrade Final ATK`.
 - For your Figures, fill out all Mythical and God slots. Heaven slots are not available yet.
-    - Go to Raid > Market and buy any you need. Buy the cheapest ones. If you need to fill all 9 slots, this will cost 400k diamonds.
-    - After buying them, equip them.
+    - ~~Go to Raid > Market and buy any you need. Buy the cheapest ones. If you need to fill all 9 slots, this will cost 400k diamonds.~~
+    - ~~After buying them, equip them.~~
+    - Update: The Raid Market has changed to a new system. Do not buy Figures! Use Raid tickets to accomplish this.
 - Get G2 sword's owned effect.
 - Summon > Accessory
     - Stop summoning after Lv15.
