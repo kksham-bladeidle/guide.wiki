@@ -47,6 +47,8 @@ If you use Summon Tornado, the rules are:
 2. Summon Tornado will cast.
 3. Any skills to the left of Summon Tornado will cast, following the main governing rule.
 
+Since Sword Qi has the same range value as Summon Tornado, its mechanic is similar to Summon Tornado.
+
 This is a chart of all skills and their use range.
 
 | Skill               | Use Range |
@@ -64,4 +66,4 @@ This is a chart of all skills and their use range.
 | Rain of Sword       | 7         |
 | Piercing Blade      | 9         |
 | Chain Link          | 100       |
-| Sword Qi            | 0         |
+| Sword Qi            | -         |
