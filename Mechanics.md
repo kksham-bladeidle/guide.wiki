@@ -63,3 +63,5 @@ This is a chart of all skills and their use range.
 | Phantom Blade       | 5         |
 | Rain of Sword       | 7         |
 | Piercing Blade      | 9         |
+| Chain Link          | 100       |
+| Sword Qi            | 0         |
