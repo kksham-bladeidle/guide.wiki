@@ -47,7 +47,7 @@ If you use Summon Tornado, the rules are:
 2. Summon Tornado will cast.
 3. Any skills to the left of Summon Tornado will cast, following the main governing rule.
 
-Since Sword Qi has the same range value as Summon Tornado, its mechanic is similar to Summon Tornado.
+Since Sword Qi has the same range value as Summon Tornado, its mechanic is similar to Summon Tornado; however, Sword Qi require a nearby enemy to activate.
 
 This is a chart of all skills and their use range.
 
