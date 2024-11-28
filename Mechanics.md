@@ -6,8 +6,8 @@
 
 ## Online Farm vs Offline Farm
 * Online requires you to keep the game open. Offline is with the game app closed.
-* Offline clears the second-to-last stage out of your 6 repeatable stages at a fixed 26 seconds per clear.
-* Online can be more efficient than offline if you can clear your stage faster than 22 seconds, accounting for the 3 seconds of transition time. However, due to the added stress and electricity needed to keep the game open, it is recommended to keep your clear time under 15 seconds to justify online over offline. To do this, you should avoid pushing too far such that your damage is insufficient to kill enemies quickly enough.
+* Offline clears the second-to-last stage out of your 6 repeatable stages at a fixed 18 seconds per clear (as of version 1.50.0).
+* Online can be more efficient than offline if you can clear your stage faster than 15 seconds, accounting for a very lenient 3 seconds of transition time. However, due to the added stress and electricity needed to keep the game open, it is recommended to keep your clear time under 15 seconds to justify online over offline. To do this, you should avoid pushing too far such that your damage is insufficient to kill enemies quickly enough.
 
 ## PEN and ACU
 PEN affects your damage. If you have less than the recommended amount, even by 1 point, your damage is halved.
